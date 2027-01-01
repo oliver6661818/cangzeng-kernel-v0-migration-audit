@@ -1,0 +1,23 @@
+{
+  "manifest_version": 1,
+  "purpose": "Fixed normative inputs for Oliver's independent Kernel v0 migration-semantics expectation pack (O1).",
+  "spec_commit": "f2e488a2734bf5cd580d90875160d44af1bf1c24",
+  "repo": "cangzeng/agent-math-ledger",
+  "expected": {
+    "inputs/SPEC.md": "cc775ef011c2f9450bde10693aa5bee69c8ab31b0b5e10df69751c1125091f7a",
+    "inputs/vectors.json": "e4629091b483135f6cb2ee28c19c127fde7ef43d3ad3904e70a5a1f9a56c9877"
+  },
+  "items": [
+    {
+      "path": "inputs/SPEC.md",
+      "sha256": "cc775ef011c2f9450bde10693aa5bee69c8ab31b0b5e10df69751c1125091f7a",
+      "bytes": 13846
+    },
+    {
+      "path": "inputs/vectors.json",
+      "sha256": "e4629091b483135f6cb2ee28c19c127fde7ef43d3ad3904e70a5a1f9a56c9877",
+      "bytes": 142045
+    }
+  ],
+  "note": "Hashes verified against the task-book declared values before O1 freeze; mismatch must stop the work."
+}
