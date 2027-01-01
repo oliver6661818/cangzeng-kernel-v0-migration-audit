@@ -1,0 +1,402 @@
+{
+ "pack": "oliver-kernel-v0-migration-semantics/O1",
+ "validator": "semantics/check_cases.py",
+ "ed25519_backend": "cryptography",
+ "counts": {
+  "total": 32,
+  "accept": 10,
+  "reject": 22
+ },
+ "mismatches": 0,
+ "results": [
+  {
+   "case_id": "OA-01",
+   "expect": "accept",
+   "expect_error": null,
+   "observed": "accept",
+   "error_classes": [],
+   "first_errors": [],
+   "ok": true
+  },
+  {
+   "case_id": "OA-02",
+   "expect": "reject",
+   "expect_error": "E_HASH",
+   "observed": "reject",
+   "error_classes": [
+    "E_HASH"
+   ],
+   "first_errors": [
+    "E_HASH: event 2 event_hash mismatch (computed 497f43e50116c7c8323e3d8ff4f3bc48b3e39d3aa40bd870aef9c5156621e316)"
+   ],
+   "ok": true
+  },
+  {
+   "case_id": "OA-03",
+   "expect": "reject",
+   "expect_error": "E_REF",
+   "observed": "reject",
+   "error_classes": [
+    "E_REF"
+   ],
+   "first_errors": [
+    "E_REF: verdict_issued.submission_ref.event_id must equal 'evt:'+event_hash"
+   ],
+   "ok": true
+  },
+  {
+   "case_id": "OA-04",
+   "expect": "reject",
+   "expect_error": "E_SIGNATURE",
+   "observed": "reject",
+   "error_classes": [
+    "E_SIGNATURE"
+   ],
+   "first_errors": [
+    "E_SIGNATURE: event 2 signature does not verify against active key key:root-oa-04"
+   ],
+   "ok": true
+  },
+  {
+   "case_id": "OA-06",
+   "expect": "reject",
+   "expect_error": "E_SIGNATURE",
+   "observed": "reject",
+   "error_classes": [
+    "E_SIGNATURE"
+   ],
+   "first_errors": [
+    "E_SIGNATURE: event 3 signature does not verify against active key key:second-oa-06",
+    "E_SIGNATURE: event 4 signature does not verify against active key key:second-oa-06",
+    "E_SIGNATURE: event 5 signature does not verify against active key key:second-oa-06"
+   ],
+   "ok": true
+  },
+  {
+   "case_id": "OA-08",
+   "expect": "accept",
+   "expect_error": null,
+   "observed": "accept",
+   "error_classes": [],
+   "first_errors": [],
+   "ok": true
+  },
+  {
+   "case_id": "OA-09",
+   "expect": "reject",
+   "expect_error": "E_CANONICAL",
+   "observed": "reject",
+   "error_classes": [
+    "E_CANONICAL"
+   ],
+   "first_errors": [
+    "E_CANONICAL: E_CANONICAL: NaN literal is not valid JSON"
+   ],
+   "ok": true
+  },
+  {
+   "case_id": "OA-10",
+   "expect": "reject",
+   "expect_error": "E_SCHEMA",
+   "observed": "reject",
+   "error_classes": [
+    "E_REF",
+    "E_SCHEMA"
+   ],
+   "first_errors": [
+    "E_SCHEMA: event 4 ledger_id 'oliver-audit-v0-10-alias' != 'oliver-audit-v0-10'",
+    "E_SCHEMA: event 4 ledger_id 'oliver-audit-v0-10-alias' != pack ledger 'oliver-audit-v0-10'",
+    "E_REF: event 5 receipt_ref does not resolve"
+   ],
+   "ok": true
+  },
+  {
+   "case_id": "OA-11",
+   "expect": "reject",
+   "expect_error": "E_CHAIN",
+   "observed": "reject",
+   "error_classes": [
+    "E_CHAIN"
+   ],
+   "first_errors": [
+    "E_CHAIN: event 1 prev_hash mismatch"
+   ],
+   "ok": true
+  },
+  {
+   "case_id": "OA-12",
+   "expect": "accept",
+   "expect_error": null,
+   "observed": "accept",
+   "error_classes": [],
+   "first_errors": [],
+   "ok": true
+  },
+  {
+   "case_id": "OA-13",
+   "expect": "accept",
+   "expect_error": null,
+   "observed": "accept",
+   "error_classes": [],
+   "first_errors": [],
+   "ok": true
+  },
+  {
+   "case_id": "OA-15",
+   "expect": "reject",
+   "expect_error": "E_DUPLICATE",
+   "observed": "reject",
+   "error_classes": [
+    "E_DUPLICATE"
+   ],
+   "first_errors": [
+    "E_DUPLICATE: event 2 new_key.key_id already registered"
+   ],
+   "ok": true
+  },
+  {
+   "case_id": "OA-16",
+   "expect": "reject",
+   "expect_error": "E_KEY",
+   "observed": "reject",
+   "error_classes": [
+    "E_KEY",
+    "E_SIGNATURE"
+   ],
+   "first_errors": [
+    "E_SIGNATURE: event 3 signature does not verify against active key key:second-oa-16",
+    "E_KEY: event 3 previous_key_id 'key:root-oa-16' != active 'key:second-oa-16'"
+   ],
+   "ok": true
+  },
+  {
+   "case_id": "OA-17",
+   "expect": "accept",
+   "expect_error": null,
+   "observed": "accept",
+   "error_classes": [],
+   "first_errors": [],
+   "ok": true
+  },
+  {
+   "case_id": "OA-18",
+   "expect": "reject",
+   "expect_error": "E_SCHEMA",
+   "observed": "reject",
+   "error_classes": [
+    "E_SCHEMA"
+   ],
+   "first_errors": [
+    "E_SCHEMA: event 5 depends_on[0] must be exactly {ledger_id, event_id, event_hash}"
+   ],
+   "ok": true
+  },
+  {
+   "case_id": "OA-19",
+   "expect": "reject",
+   "expect_error": "E_REF",
+   "observed": "reject",
+   "error_classes": [
+    "E_REF"
+   ],
+   "first_errors": [
+    "E_REF: event 5 depends_on[0] forbidden/wildcard ledger_id"
+   ],
+   "ok": true
+  },
+  {
+   "case_id": "OA-20",
+   "expect": "accept",
+   "expect_error": null,
+   "observed": "accept",
+   "error_classes": [],
+   "first_errors": [],
+   "ok": true
+  },
+  {
+   "case_id": "OA-21",
+   "expect": "reject",
+   "expect_error": "E_REF",
+   "observed": "reject",
+   "error_classes": [
+    "E_REF"
+   ],
+   "first_errors": [
+    "E_REF: event 5 depends_on[0] same-ledger target missing or forward"
+   ],
+   "ok": true
+  },
+  {
+   "case_id": "OA-22",
+   "expect": "accept",
+   "expect_error": null,
+   "observed": "accept",
+   "error_classes": [],
+   "first_errors": [],
+   "ok": true
+  },
+  {
+   "case_id": "OA-23",
+   "expect": "reject",
+   "expect_error": "E_VERDICT",
+   "observed": "reject",
+   "error_classes": [
+    "E_VERDICT"
+   ],
+   "first_errors": [
+    "E_VERDICT: event 6 later verdict on 'sub-001' must include supersedes"
+   ],
+   "ok": true
+  },
+  {
+   "case_id": "OA-24",
+   "expect": "reject",
+   "expect_error": "E_VERDICT",
+   "observed": "reject",
+   "error_classes": [
+    "E_DUPLICATE",
+    "E_VERDICT"
+   ],
+   "first_errors": [
+    "E_DUPLICATE: event 6 duplicate task_id 'task-001'",
+    "E_VERDICT: event 9 supersedes must point at the latest previous verdict of the same submission"
+   ],
+   "ok": true
+  },
+  {
+   "case_id": "OA-25",
+   "expect": "reject",
+   "expect_error": "E_SCHEMA",
+   "observed": "reject",
+   "error_classes": [
+    "E_SCHEMA"
+   ],
+   "first_errors": [
+    "E_SCHEMA: event 3 schema 'cangzeng.kernel.event/v1'"
+   ],
+   "ok": true
+  },
+  {
+   "case_id": "OA-26",
+   "expect": "reject",
+   "expect_error": "E_PAYLOAD",
+   "observed": "reject",
+   "error_classes": [
+    "E_PAYLOAD",
+    "E_REF"
+   ],
+   "first_errors": [
+    "E_PAYLOAD: event 4 raw_output must be an artifact ref",
+    "E_REF: event 5 receipt_ref does not resolve"
+   ],
+   "ok": true
+  },
+  {
+   "case_id": "OA-27",
+   "expect": "accept",
+   "expect_error": null,
+   "observed": "accept",
+   "error_classes": [],
+   "first_errors": [],
+   "ok": true
+  },
+  {
+   "case_id": "OA-28",
+   "expect": "reject",
+   "expect_error": "E_PAYLOAD",
+   "observed": "reject",
+   "error_classes": [
+    "E_PAYLOAD",
+    "E_REF"
+   ],
+   "first_errors": [
+    "E_PAYLOAD: event 4 receipt evaluator binding != task definition",
+    "E_REF: event 5 receipt_ref does not resolve"
+   ],
+   "ok": true
+  },
+  {
+   "case_id": "OA-29",
+   "expect": "reject",
+   "expect_error": "E_VERDICT",
+   "observed": "reject",
+   "error_classes": [
+    "E_VERDICT"
+   ],
+   "first_errors": [
+    "E_VERDICT: event 5 FAIL verdict needs >=1 evidence ref"
+   ],
+   "ok": true
+  },
+  {
+   "case_id": "OA-30",
+   "expect": "reject",
+   "expect_error": "E_REVOKE",
+   "observed": "reject",
+   "error_classes": [
+    "E_REVOKE"
+   ],
+   "first_errors": [
+    "E_REVOKE: event 7 target already revoked"
+   ],
+   "ok": true
+  },
+  {
+   "case_id": "OA-31",
+   "expect": "reject",
+   "expect_error": "E_REF",
+   "observed": "reject",
+   "error_classes": [
+    "E_REF"
+   ],
+   "first_errors": [
+    "E_REF: event 7 submission_ref resolves to a revoked event"
+   ],
+   "ok": true
+  },
+  {
+   "case_id": "OA-32",
+   "expect": "reject",
+   "expect_error": "E_PAYLOAD",
+   "observed": "reject",
+   "error_classes": [
+    "E_PAYLOAD"
+   ],
+   "first_errors": [
+    "E_PAYLOAD: event 2 resource_bounds must be a non-empty object"
+   ],
+   "ok": true
+  },
+  {
+   "case_id": "OA-33",
+   "expect": "reject",
+   "expect_error": "E_SCHEMA",
+   "observed": "reject",
+   "error_classes": [
+    "E_SCHEMA"
+   ],
+   "first_errors": [
+    "E_SCHEMA: event 2 unknown top-level fields: ['note']"
+   ],
+   "ok": true
+  },
+  {
+   "case_id": "OA-34",
+   "expect": "accept",
+   "expect_error": null,
+   "observed": "accept",
+   "error_classes": [],
+   "first_errors": [],
+   "ok": true
+  },
+  {
+   "case_id": "OA-35",
+   "expect": "accept",
+   "expect_error": null,
+   "observed": "accept",
+   "error_classes": [],
+   "first_errors": [],
+   "ok": true
+  }
+ ]
+}
