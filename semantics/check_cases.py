@@ -235,6 +235,7 @@ class LogValidator:
         self.keys = {}          # key_id -> public_key raw bytes
         self.events_by_hash = {}  # hash -> event
         self.registry = {}      # task/submission/receipt/verdict id -> event hash
+        self.ids = {"task": [], "submission": [], "receipt": [], "verdict": []}
         self.task_binding = {}  # task_id -> (evaluator_id, evaluator_version)
         self.sub_task = {}      # submission_id -> task_id
         self.sub_of_receipt = {}  # receipt_id -> submission_id
@@ -409,6 +410,7 @@ class LogValidator:
                 errs.append(("E_DUPLICATE", "event %d duplicate task_id %r" % (idx, tid)))
             else:
                 self.registry[tid] = h
+                self.ids["task"].append(tid)
             if p.get("task_id") and not self._art_ref(p.get("statement"), "statement", errs):
                 pass
             self._art_ref(p.get("predicate"), "predicate", errs)
@@ -425,7 +427,7 @@ class LogValidator:
                 errs.append(("E_PAYLOAD", "event %d resource_bounds must be a non-empty object" % idx))
             elif tid and isinstance(tid, str):
                 self.task_binding[tid] = (p.get("evaluator_id"), p.get("evaluator_version"))
-            self.state["task_ids"] = list(self.registry)
+            self.state["task_ids"] = list(self.ids["task"])
 
         elif kind == "submission_registered":
             sid = p.get("submission_id")
@@ -435,6 +437,7 @@ class LogValidator:
                 errs.append(("E_DUPLICATE", "event %d duplicate submission_id %r" % (idx, sid)))
             else:
                 self.registry[sid] = h
+                self.ids["submission"].append(sid)
             ref_h = reg_ref("task_ref", kind)
             task_id = self._task_of(ref_h, errs, idx)
             if not isinstance(p.get("artifacts"), list) or not p["artifacts"]:
@@ -444,8 +447,7 @@ class LogValidator:
                     self._art_ref(a, "artifacts[%d]" % i, errs)
             if task_id:
                 self.sub_task[sid] = task_id
-            self.state["submission_ids"] = [k for k in self.registry
-                                            if k.startswith("sub")]
+            self.state["submission_ids"] = list(self.ids["submission"])
 
         elif kind == "receipt_recorded":
             rid = p.get("receipt_id")
@@ -455,6 +457,7 @@ class LogValidator:
                 errs.append(("E_DUPLICATE", "event %d duplicate receipt_id %r" % (idx, rid)))
             else:
                 self.registry[rid] = h
+                self.ids["receipt"].append(rid)
             t_ref = reg_ref("task_ref", kind)
             s_ref = reg_ref("submission_ref", kind)
             if not isinstance(p.get("exit_code"), int) or isinstance(p.get("exit_code"), bool):
@@ -479,6 +482,7 @@ class LogValidator:
                 errs.append(("E_PAYLOAD", "event %d receipt evaluator binding != task "
                              "definition" % idx))
             self.sub_of_receipt[rid] = sub_id
+            self.state["receipt_ids"] = list(self.ids["receipt"])
 
         elif kind == "verdict_issued":
             vid = p.get("verdict_id")
@@ -488,6 +492,7 @@ class LogValidator:
                 errs.append(("E_DUPLICATE", "event %d duplicate verdict_id %r" % (idx, vid)))
             else:
                 self.registry[vid] = h
+                self.ids["verdict"].append(vid)
             t_ref = reg_ref("task_ref", kind)
             s_ref = reg_ref("submission_ref", kind)
             r_ref = reg_ref("receipt_ref", kind)
@@ -529,7 +534,7 @@ class LogValidator:
                     "verdict_id": vid, "result": result,
                     "verdict_event_hash": h,
                 }
-            self.state["verdict_ids"] = [k for k in self.registry if k.startswith("verdict")]
+            self.state["verdict_ids"] = list(self.ids["verdict"])
 
         elif kind == "revoked":
             ref_h = self._event_ref(p.get("target_ref"), "revoked.target_ref", errs)
