@@ -51,3 +51,13 @@ sha256sum inputs/SPEC.md inputs/vectors.json
 python3 semantics/check_cases.py semantics/expected_cases.json --out /tmp/o1_selfcheck.json
 # expect: 32 cases, mismatches = 0
 ```
+
+## Tag status (2027-01-02, appended)
+
+The `o1-freeze` tag/release could not be created at publication time: the
+release page's tag selector ignores programmatic keyboard input, and the
+session hit repeated network interruptions (external-trial/friction_log.md
+F-008). The freeze evidence therefore rests on the two PUBLIC commit hashes
+above (`597f78caf…` freeze tree, `a12786d8…` corrected declaration), which are
+immutable and independently checkable. If and when the tag is created, this
+file will be appended again with the tag hash.
