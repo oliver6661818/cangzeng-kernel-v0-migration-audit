@@ -106,3 +106,21 @@ Fixed (verdict task_ref vs sub_task cross-check added); post-fix regression:
 O1 self-check 32/32 (0 mismatches), O3 replay all_checks_pass, public vectors
 6/6 golden + 22/22 poison rejected (19 exact classes; P05/P07/P09 rejected
 with neighbouring classes, recorded as acceptable per task book §4.2).
+
+## F-010 · external access trial attempt #2 (fresh isolated subagent #2, after the doc revision) — grading
+
+A second fresh, context-isolated agent followed the REVISED
+GETTING_STARTED.md with no oral supplementation and completed all steps 1-8
+offline. Its own ledger (`fresh-trial-agent2-ledger-001`, fingerprint
+`5fa7e77207e0f7e7d28740072890efc7a8e522abd0c052b7f496e25f40a8ce84`), 6-event
+chain with a supersedes re-judgment, cross-ledger depends_on, its own staging
+submission (preflight 4/4), 4-leg self-test all_pass, public vectors
+6/6 + 22/22 rejected. Its own answer to the grading question: **"YES — every
+step completed from GETTING_STARTED.md alone"** (six friction entries
+F-001..F-006, all documentation-wording or environment adaptations such as
+clone-vs-provided-tree, generator --force inside the participant's own staging
+copy, and report destination; none required external information).
+
+**Grading per task book §6.3: external access trial COMPLETE** (second
+attempt, after the documentation revision; final confirmation rests with the
+registrar). Attempt #1's five blockers were fixed between the attempts.
