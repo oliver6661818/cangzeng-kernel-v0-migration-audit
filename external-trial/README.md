@@ -1,14 +1,14 @@
 # O4 — external access trial (minimal task package, WO-035 domain material)
 
 Status: **document self-test COMPLETE** (report.json all_pass=true).
-External access trial attempt #1 (fresh isolated subagent, 2027-01-02) is in
-`external-agent-trial/`: every step completed, 0 validation errors on its own
-ledger, BUT the participant needed information beyond GETTING_STARTED.md five
-times (F1/F3/F4/F5/F6) — so per task book §6.3 the trial is NOT yet graded
-"external access trial complete". The documented blockers are fixed
-(GETTING_STARTED.md revised; new semantics/check_vectors.py; check_cases.py
-P22 cross-check bug fixed); a second fresh run after the revision decides the
-grading.
+External access trial: attempt #1 (`external-agent-trial/`) completed but
+needed information beyond the file five times — not graded complete. After the
+documentation revision, **attempt #2 (`external-agent-trial-2/`, fresh
+isolated subagent #2, 2027-01-02) completed all steps from the file alone
+(its own answer: YES), zero validation errors, all 4 legs pass** — per task
+book §6.3 this is graded **external access trial COMPLETE** (friction
+F-001..F-006 are documentation-wording/environment items; final confirmation
+rests with the registrar).
 
 - `GETTING_STARTED.md` — the eight-step path for a fresh participant
 - `make_run_once_submission.py` + `submission_preflight.py` — merged #320 tools
