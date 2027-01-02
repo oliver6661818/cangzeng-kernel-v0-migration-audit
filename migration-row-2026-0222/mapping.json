@@ -1,0 +1,89 @@
+{
+  "mapping_version": 1,
+  "generated_by": "migration-row-2026-0222/events/make_migration_events.py",
+  "ledger_id": "oliver-migration-0222",
+  "source": {
+    "repo": "cangzeng/agent-math-ledger",
+    "anchor_commit": "47649e0cd18c11bf2d870bfc4a99b390f4fb61f7",
+    "row_id": "ROW-2026-0222",
+    "slot": "A1-artifact",
+    "corpus_cell": "AS-13",
+    "snapshot_dir": "legacy_snapshot/",
+    "source_index": "legacy_snapshot/source_index.json"
+  },
+  "legacy_events": [
+    {
+      "legacy_ref": "PR #45",
+      "actor": "david8881818",
+      "created_at": "2026-12-22T02:14:48Z",
+      "outcome": "closed, NOT merged",
+      "registrar_verdict_class": "FORMAL_REJECTION",
+      "verdict_detail": "receipt hashes not reproducible: committed checker sha aa26b9d6c4eaa9ff4352e2979285c311c4f44757cd90af42af7390e561ec3ada vs receipt de474c1cedb3960c049d14912f82cf0a5289534ceec7016186fe96e6d5881aa3; stdout sha neither raw fff6daea61ed4294567812c354d96b432193050dccc137769236fedbed4bf6aa nor LF af470d9b338832eca3b6b4d75a6933365b289647a4dde98fce8f9be79cda7834 matched receipt 957ee3a6cdb03ffb6fa65f7d989bddf73963b3220d945f11a19ff0c8a2b299f6; receipt-embedded stdout produced by a different script version",
+      "kernel_mapping": "submission_registered sub-45-formal-rejected ONLY (artifacts preserved); NO receipt, NO verdict - a formal rejection is not a mathematical FAIL and not a verdict; the kernel chain records that no valid receipt was ever produced and the path terminates",
+      "pr_head_commit": "f99fbe1d5a18671bdc2841d8d2701c78edf367eb",
+      "checker_sha256_committed": "aa26b9d6c4eaa9ff4352e2979285c311c4f44757cd90af42af7390e561ec3ada",
+      "checker_replay": {
+        "exit_code": 0,
+        "raw_stdout_sha256": "fff6daea61ed4294567812c354d96b432193050dccc137769236fedbed4bf6aa",
+        "lf_stdout_sha256": "af470d9b338832eca3b6b4d75a6933365b289647a4dde98fce8f9be79cda7834",
+        "last_line": "RESULT: P1_STATIC_O_N2_BOUND_RECOMPUTED",
+        "reproduced_registrar_verdict": true,
+        "artifact": "events/artifacts/pr45_replay_result.json"
+      }
+    },
+    {
+      "legacy_ref": "PR #55",
+      "actor": "david8881818",
+      "created_at": "2026-12-23T01:23:59Z",
+      "merged_at": "2026-12-23 (closed merged=True)",
+      "outcome": "merged; replacement submission fixing LF normalisation",
+      "pr_title_supersedes_note": "the PR title's 'supersedes #45' is PR-layer mechanics; kernel-level supersedes is a verdict-replacement on the SAME submission and DOES NOT apply here",
+      "kernel_mapping": "submission_registered sub-55-merged (new submission, does not overwrite sub-45) -> receipt_recorded receipt-55-reproduced -> verdict_issued verdict-55-pass; NO supersedes anywhere",
+      "checker_sha256": "daaf76bc153d2a236a7916142d64fd39e25c1e37b0582358a48a801a15be6231",
+      "stdout_sha256_row_card": "3e3ba26bc4989ece25683942ce2004964136d7b9383f95f770fa7ad246fb626b",
+      "checker_replay": {
+        "exit_code": 0,
+        "stdout_sha256_reproduced": "3e3ba26bc4989ece25683942ce2004964136d7b9383f95f770fa7ad246fb626b",
+        "match": true,
+        "artifacts": ["events/artifacts/pr55_replay_stdout_lf.txt", "events/artifacts/pr55_checker_replay.json"]
+      }
+    },
+    {
+      "legacy_ref": "state_transition on rows/ROW-2026-0222.json",
+      "actor": "external (david8881818)",
+      "timestamp": "2026-12-23T01:12:13Z",
+      "from": "SUSPENDED",
+      "to": "VERIFIED",
+      "kernel_mapping": "verdict_issued verdict-55-pass result=PASS reason_code=legacy-state-transition-SUSPENDED-to-VERIFIED-reproduced; append-only, no history rewritten"
+    }
+  ],
+  "migration_actor": {
+    "github_account": "oliver6661818",
+    "kernel_key_id": "key:migration-mig-0222",
+    "public_key": "fb62f1232ba1e163e1039b281d169801b568ca8aaeb287397f4f594382ea2c43",
+    "fingerprint": "72e9e74e0f3fd12c804d19a798640b015ac7d6eb5e2b1c306a24ffd085d1764e",
+    "custody": "random 32-byte seed stored ONLY in .migration_keys/mig-0222.seed (git-ignored, never committed); ledger verification needs only the public key"
+  },
+  "legacy_evaluator": {
+    "path": "checker/static_p1_0222.py",
+    "version": "v1-2026-12-23 (PR #55 merged version)",
+    "sha256": "daaf76bc153d2a236a7916142d64fd39e25c1e37b0582358a48a801a15be6231",
+    "environment": "python >= 3.8 stdlib only, no network; replayed on Python 3.13.12 (Windows) with exit 0",
+    "exit_code": 0,
+    "stdout_sha256": "3e3ba26bc4989ece25683942ce2004964136d7b9383f95f770fa7ad246fb626b"
+  },
+  "semantic_decisions": [
+    "formal rejection is NOT translated into a mathematical FAIL verdict (task book §5.3); it maps to 'no valid receipt/verdict' on sub-45",
+    "PR-layer 'supersedes' is NOT translated into a kernel supersedes event; no verdict re-judgment existed on any single submission",
+    "no withdrawal events: the legacy ledger had none (N/A recorded here, not invented)",
+    "all migration events use REAL migration timestamps signed by the migration key; no historical actor is impersonated",
+    "legacy->v0 provenance lives in this mapping.json; migration_declared is NOT used (it is a schema-version event, not a row migration marker)"
+  ],
+  "unmapped_fields": [
+    {"field": "budget (research-grade / L=1 row / k=1 / E=None)", "reason": "legacy bookkeeping has no kernel equivalent; recorded here only"},
+    {"field": "protocol_slots[0].status=closed + P2 global chamber NOT_RUN note", "reason": "slot bookkeeping and the untouched P2 conclusion are outside the A1-artifact task scope; P2 stays NOT_RUN"},
+    {"field": "certificate_status.L3 / marker_scope / alignment", "reason": "registrar-internal bookkeeping; no kernel equivalent"},
+    {"field": "leaderboard / five-board credit effects of PR #55", "reason": "credit is VIEW/APP layer, explicitly not in the kernel (SPEC §1)"},
+    {"field": "recognition/history entry wording", "reason": "prose notes preserved verbatim in legacy_snapshot; not mapped to kernel payloads"}
+  ]
+}
