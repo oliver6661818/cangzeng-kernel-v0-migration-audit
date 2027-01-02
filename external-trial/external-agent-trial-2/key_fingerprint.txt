@@ -1,0 +1,6 @@
+ledger_id: fresh-trial-agent2-ledger-001
+
+public_key: 2ea0f59f8a8c936da745593d096a438f19e4220fc514e50a00f48f62d0d5eb03
+
+fingerprint: 5fa7e77207e0f7e7d28740072890efc7a8e522abd0c052b7f496e25f40a8ce84
+
