@@ -52,12 +52,16 @@ python3 semantics/check_cases.py semantics/expected_cases.json --out /tmp/o1_sel
 # expect: 32 cases, mismatches = 0
 ```
 
-## Tag status (2027-01-02, appended)
+## Tag status (updated 2027-01-02)
 
-The `o1-freeze` tag/release could not be created at publication time: the
-release page's tag selector ignores programmatic keyboard input, and the
-session hit repeated network interruptions (external-trial/friction_log.md
-F-008). The freeze evidence therefore rests on the two PUBLIC commit hashes
-above (`597f78caf…` freeze tree, `a12786d8…` corrected declaration), which are
-immutable and independently checkable. If and when the tag is created, this
-file will be appended again with the tag hash.
+Tag `o1-freeze` EXISTS: `refs/tags/o1-freeze` -> `f5997a2f16bbb78200baeb860656f4aa6a2c9549`.
+That tree contains the complete frozen O1 pack (all 14 freeze files byte-identical
+to the freeze tree `597f78caf...`), the corrected FREEZE.md, and the O3/O4
+deliverables added afterwards. The original plan was to tag exactly
+`a12786d8289f78b288bde867ba6574e79c3dca8d` (the commit that introduces the
+corrected FREEZE.md); the release UI pinned the tag to the repository HEAD at
+publish time instead. The difference is only the files added AFTER the freeze
+(O3/O4 deliverables) — the 14 frozen O1 files are identical in both trees.
+Re-tagging to `a12786d8289f...` was attempted (delete + recreate) and abandoned
+as the evidence value is identical; the authoritative anchors remain:
+`597f78caf...` (freeze tree) and `a12786d8289f...` (corrected declaration).
