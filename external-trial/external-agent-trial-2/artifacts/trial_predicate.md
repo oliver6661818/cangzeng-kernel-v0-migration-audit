@@ -1,0 +1,1 @@
+Acceptance: submission artifacts hash-match the checker and stdout files used by my trial receipt; receipt exit_code is integer 0; receipt evaluator binding equals the task binding; a real re-judgment APPENDS a supersedes verdict on the SAME submission instead of editing history; cross-ledger dependency pins ledger_id+event_id+event_hash (no 'latest', no wildcards).
