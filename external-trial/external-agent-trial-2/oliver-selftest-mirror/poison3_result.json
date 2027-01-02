@@ -1,0 +1,15 @@
+{
+  "poison": "3_stdout_edited_stale_sha",
+  "exit_code": 1,
+  "caught": true,
+  "evidence_lines": [
+    "-- anchors (anchor_resolve_check.py) --",
+    "RESULT: ANCHORS RESOLVED",
+    "-- line_endings (receipt_line_ending_check.py) --",
+    "::error::ROW-2026-0469/T1-recompute: stdout.txt does not match receipt.stdout (bytes differ; file 426 bytes, receipt 426 bytes)",
+    "RESULT: FAIL",
+    "-- custody (custody_check.py) --",
+    "RESULT: custody annotations PASS (42 submissions)",
+    "RESULT: PREFLIGHT FAIL (line_endings)"
+  ]
+}
