@@ -1,0 +1,15 @@
+{
+  "pr45_head": "f99fbe1d5a18671bdc2841d8d2701c78edf367eb",
+  "exit_code": 0,
+  "raw_bytes": 1125,
+  "raw_sha256": "fff6daea61ed4294567812c354d96b432193050dccc137769236fedbed4bf6aa",
+  "lf_bytes": 1111,
+  "lf_sha256": "af470d9b338832eca3b6b4d75a6933365b289647a4dde98fce8f9be79cda7834",
+  "last_line": "RESULT: P1_STATIC_O_N2_BOUND_RECOMPUTED",
+  "registrar_verdict": {
+    "exit_code": 0,
+    "last_line": "RESULT: P1_STATIC_O_N2_BOUND_RECOMPUTED",
+    "raw_stdout_sha": "fff6daea61ed4294567812c354d96b432193050dccc137769236fedbed4bf6aa",
+    "lf_stdout_sha": "af470d9b338832eca3b6b4d75a6933365b289647a4dde98fce8f9be79cda7834"
+  }
+}
