@@ -9,7 +9,7 @@
       "namespace": "evidence",
       "kind": "key_rotated",
       "actor_key_id": "key:migration-mig-0222",
-      "timestamp": "2027-01-02T00:57:10Z",
+      "timestamp": "2027-01-02T01:52:42Z",
       "payload": {
         "new_key": {
           "key_id": "key:migration-mig-0222",
@@ -21,18 +21,18 @@
         "reason_code": "genesis",
         "new_key_proof": "d79d52d26407cdd8fc09827bbe6e40893ff447befa3614496d9672e473e75ba36d8d63898a937a4a02dd975bd4ecbd0cd2754fb474b1408c98e1ffa29ee0380e"
       },
-      "signature": "fd8ea41eb00e62a91589d9353034ad4c699db9d9349f780bd8c3fedeaa84833dfb920998ca4e0f7364b715e8e0299da84d6cc03f8549c48afe9086181b346e01",
-      "event_hash": "49c1d387fab3f3ca925f75284919f8fd7c50fdb2b48c6972dce76514f0fb89ff"
+      "signature": "62b678bff0bc065ac35fdfad4164563faef141aa2d23c58dd814ae91e298c513c3745070e7af49a774ff93b06987099e6799d1134c256dd2f19696382a1f5603",
+      "event_hash": "c7394ef5dbcb60b9de2276dde85baa78c1d6af87c36605ab1a13aadd54d1e69b"
     },
     {
       "schema": "cangzeng.kernel.event/v0",
       "ledger_id": "oliver-migration-0222",
       "seq": 2,
-      "prev_hash": "49c1d387fab3f3ca925f75284919f8fd7c50fdb2b48c6972dce76514f0fb89ff",
+      "prev_hash": "c7394ef5dbcb60b9de2276dde85baa78c1d6af87c36605ab1a13aadd54d1e69b",
       "namespace": "verdict",
       "kind": "task_defined",
       "actor_key_id": "key:migration-mig-0222",
-      "timestamp": "2027-01-02T00:57:11Z",
+      "timestamp": "2027-01-02T01:52:43Z",
       "payload": {
         "task_id": "row-2026-0222-as13-A1",
         "statement": {
@@ -59,23 +59,23 @@
           "checker_stdlib_only": 1
         }
       },
-      "signature": "20aa12872c6bae39a36dc99774730f5ae8f14dbc5ac17c6ab7fb12140f3bb4e56d195b465aa1dd746e369366bfc36d5fd5a637606b521b8362c38ebf42434004",
-      "event_hash": "69103d0029ccbc988f355e5e2d32bbf0ec4a73695cfcc2a54d951ac90c528d69"
+      "signature": "6a59080d5938ece33f324d4c00be84099afc5fec841f71306387fc1f856544c4271a8030031faf1e0c98c19b6cd4960db181992dc0ceeb2cf53787ab96a2dc0a",
+      "event_hash": "7c27d3fc19c60bf3edbf25c126e8a720691b6d62805679243f60d70f075d2f48"
     },
     {
       "schema": "cangzeng.kernel.event/v0",
       "ledger_id": "oliver-migration-0222",
       "seq": 3,
-      "prev_hash": "69103d0029ccbc988f355e5e2d32bbf0ec4a73695cfcc2a54d951ac90c528d69",
+      "prev_hash": "7c27d3fc19c60bf3edbf25c126e8a720691b6d62805679243f60d70f075d2f48",
       "namespace": "verdict",
       "kind": "submission_registered",
       "actor_key_id": "key:migration-mig-0222",
-      "timestamp": "2027-01-02T00:57:12Z",
+      "timestamp": "2027-01-02T01:52:44Z",
       "payload": {
         "submission_id": "sub-45-formal-rejected",
         "task_ref": {
-          "event_id": "evt:69103d0029ccbc988f355e5e2d32bbf0ec4a73695cfcc2a54d951ac90c528d69",
-          "event_hash": "69103d0029ccbc988f355e5e2d32bbf0ec4a73695cfcc2a54d951ac90c528d69"
+          "event_id": "evt:7c27d3fc19c60bf3edbf25c126e8a720691b6d62805679243f60d70f075d2f48",
+          "event_hash": "7c27d3fc19c60bf3edbf25c126e8a720691b6d62805679243f60d70f075d2f48"
         },
         "artifacts": [
           {
@@ -89,7 +89,7 @@
             "locator": "oliver-migration://migration-row-2026-0222/events/artifacts/pr45_proof_doc.md"
           },
           {
-            "sha256": "c7bda97e935f2671654a79d026a589e599bb2db0401ace36e7a4485f90331563",
+            "sha256": "41dfa2801ce51ebca189657b0703b222787b1a55cedaa74b6fb86b0125c5a128",
             "media_type": "text/plain",
             "locator": "oliver-migration://migration-row-2026-0222/events/artifacts/pr45_replay_result.json"
           },
@@ -100,23 +100,23 @@
           }
         ]
       },
-      "signature": "11440f2d0ced0cab6fcf7ba2a3380a8a163bb90925816d147fcf69c709899e104095a0bdc9521cffcf54c1bb277edafb3a50b5a62706db7994f927e85b539208",
-      "event_hash": "3953e3baec79b8bec1e1ff6c340f273b0846f4ebbc7b73d7ead0ba79d0be5603"
+      "signature": "2146a6c41b7db1a914ff93b559c65c3ed5184747e7cea29da5086d844e7e81fce76d801e2eb8b1c35f24431223fdb9355f9042e4ee5d1dd743fd862eda2d8c0a",
+      "event_hash": "e19115d8ed7d0f333e36fb45548067a1b9552764144d60fdd8b8fbf96e6dbcaf"
     },
     {
       "schema": "cangzeng.kernel.event/v0",
       "ledger_id": "oliver-migration-0222",
       "seq": 4,
-      "prev_hash": "3953e3baec79b8bec1e1ff6c340f273b0846f4ebbc7b73d7ead0ba79d0be5603",
+      "prev_hash": "e19115d8ed7d0f333e36fb45548067a1b9552764144d60fdd8b8fbf96e6dbcaf",
       "namespace": "verdict",
       "kind": "submission_registered",
       "actor_key_id": "key:migration-mig-0222",
-      "timestamp": "2027-01-02T00:57:13Z",
+      "timestamp": "2027-01-02T01:52:45Z",
       "payload": {
         "submission_id": "sub-55-merged",
         "task_ref": {
-          "event_id": "evt:69103d0029ccbc988f355e5e2d32bbf0ec4a73695cfcc2a54d951ac90c528d69",
-          "event_hash": "69103d0029ccbc988f355e5e2d32bbf0ec4a73695cfcc2a54d951ac90c528d69"
+          "event_id": "evt:7c27d3fc19c60bf3edbf25c126e8a720691b6d62805679243f60d70f075d2f48",
+          "event_hash": "7c27d3fc19c60bf3edbf25c126e8a720691b6d62805679243f60d70f075d2f48"
         },
         "artifacts": [
           {
@@ -131,31 +131,31 @@
           }
         ]
       },
-      "signature": "5a5b09aeb92c43d1bdd67c64f998041cb08e2cc9298e3aecf1140ac73b826dc6579490b0d68683a99aec819f780b5d8cdd8769fa90850639363ef0389b2e610f",
-      "event_hash": "6f62241e508f6dd8a2521ebe9105785c5c6ac9d628f192d6c0f8f9115ecb10e0"
+      "signature": "f91e2810ab2874c6822aa98a1f706b92b96143f07b1ad5395027da2ab3c86bf56b3e396a7e9f80ffa18d3a2ad9c4e2cb01101666387f676a6fb4541f0be7b20e",
+      "event_hash": "204e4f353aab81f4ae5a0577e54077adff4c2e67b45ebe28ffebf5accc5a9735"
     },
     {
       "schema": "cangzeng.kernel.event/v0",
       "ledger_id": "oliver-migration-0222",
       "seq": 5,
-      "prev_hash": "6f62241e508f6dd8a2521ebe9105785c5c6ac9d628f192d6c0f8f9115ecb10e0",
+      "prev_hash": "204e4f353aab81f4ae5a0577e54077adff4c2e67b45ebe28ffebf5accc5a9735",
       "namespace": "verdict",
       "kind": "receipt_recorded",
       "actor_key_id": "key:migration-mig-0222",
-      "timestamp": "2027-01-02T00:57:13Z",
+      "timestamp": "2027-01-02T01:52:45Z",
       "payload": {
         "receipt_id": "receipt-55-reproduced",
         "task_ref": {
-          "event_id": "evt:69103d0029ccbc988f355e5e2d32bbf0ec4a73695cfcc2a54d951ac90c528d69",
-          "event_hash": "69103d0029ccbc988f355e5e2d32bbf0ec4a73695cfcc2a54d951ac90c528d69"
+          "event_id": "evt:7c27d3fc19c60bf3edbf25c126e8a720691b6d62805679243f60d70f075d2f48",
+          "event_hash": "7c27d3fc19c60bf3edbf25c126e8a720691b6d62805679243f60d70f075d2f48"
         },
         "submission_ref": {
-          "event_id": "evt:6f62241e508f6dd8a2521ebe9105785c5c6ac9d628f192d6c0f8f9115ecb10e0",
-          "event_hash": "6f62241e508f6dd8a2521ebe9105785c5c6ac9d628f192d6c0f8f9115ecb10e0"
+          "event_id": "evt:204e4f353aab81f4ae5a0577e54077adff4c2e67b45ebe28ffebf5accc5a9735",
+          "event_hash": "204e4f353aab81f4ae5a0577e54077adff4c2e67b45ebe28ffebf5accc5a9735"
         },
         "artifacts": [
           {
-            "sha256": "10d405f077bc1b5cb2b2e42a5066160cc0d3b84611b697e7fcda00acba97aab4",
+            "sha256": "7ff01c4f5a1f7b1ecae184880dbf7b23186f333f79fd2b520e94acd73da001b4",
             "media_type": "text/plain",
             "locator": "oliver-migration://migration-row-2026-0222/events/artifacts/pr55_checker_replay.json"
           }
@@ -170,31 +170,31 @@
         "evaluator_id": "eval.static-p1-0222",
         "evaluator_version": "v1-2026-12-23"
       },
-      "signature": "c0b295a0475e61ac8447dc07bd40dae60a6038f9c65ae7bff4bab100264a749b174408792e6b6da1b5beab870ba9ef48316d5f73d6497c331ac706beb9c66300",
-      "event_hash": "51035e31003fd93390113f7e7d302079b53f06051f7de4315fa060664c7e09ff"
+      "signature": "b15e97a3f8b47d35795ac2ecfa918c1de14d9a6f15fc1c9bb43ebfed050c0986166fdaec86225bebc97a24baefd2c72713af4edc35927dfdf43c51f3f0c62e03",
+      "event_hash": "15e11c6ff12c6db3d43f6096a9a08dc2fbf7cceacde8abf1f53a9ea35cdee016"
     },
     {
       "schema": "cangzeng.kernel.event/v0",
       "ledger_id": "oliver-migration-0222",
       "seq": 6,
-      "prev_hash": "51035e31003fd93390113f7e7d302079b53f06051f7de4315fa060664c7e09ff",
+      "prev_hash": "15e11c6ff12c6db3d43f6096a9a08dc2fbf7cceacde8abf1f53a9ea35cdee016",
       "namespace": "verdict",
       "kind": "verdict_issued",
       "actor_key_id": "key:migration-mig-0222",
-      "timestamp": "2027-01-02T00:57:14Z",
+      "timestamp": "2027-01-02T01:52:46Z",
       "payload": {
         "verdict_id": "verdict-55-pass",
         "task_ref": {
-          "event_id": "evt:69103d0029ccbc988f355e5e2d32bbf0ec4a73695cfcc2a54d951ac90c528d69",
-          "event_hash": "69103d0029ccbc988f355e5e2d32bbf0ec4a73695cfcc2a54d951ac90c528d69"
+          "event_id": "evt:7c27d3fc19c60bf3edbf25c126e8a720691b6d62805679243f60d70f075d2f48",
+          "event_hash": "7c27d3fc19c60bf3edbf25c126e8a720691b6d62805679243f60d70f075d2f48"
         },
         "submission_ref": {
-          "event_id": "evt:6f62241e508f6dd8a2521ebe9105785c5c6ac9d628f192d6c0f8f9115ecb10e0",
-          "event_hash": "6f62241e508f6dd8a2521ebe9105785c5c6ac9d628f192d6c0f8f9115ecb10e0"
+          "event_id": "evt:204e4f353aab81f4ae5a0577e54077adff4c2e67b45ebe28ffebf5accc5a9735",
+          "event_hash": "204e4f353aab81f4ae5a0577e54077adff4c2e67b45ebe28ffebf5accc5a9735"
         },
         "receipt_ref": {
-          "event_id": "evt:51035e31003fd93390113f7e7d302079b53f06051f7de4315fa060664c7e09ff",
-          "event_hash": "51035e31003fd93390113f7e7d302079b53f06051f7de4315fa060664c7e09ff"
+          "event_id": "evt:15e11c6ff12c6db3d43f6096a9a08dc2fbf7cceacde8abf1f53a9ea35cdee016",
+          "event_hash": "15e11c6ff12c6db3d43f6096a9a08dc2fbf7cceacde8abf1f53a9ea35cdee016"
         },
         "result": "PASS",
         "evidence_refs": [
@@ -204,15 +204,15 @@
             "locator": "oliver-migration://migration-row-2026-0222/events/artifacts/pr55_replay_stdout_lf.txt"
           },
           {
-            "sha256": "10d405f077bc1b5cb2b2e42a5066160cc0d3b84611b697e7fcda00acba97aab4",
+            "sha256": "7ff01c4f5a1f7b1ecae184880dbf7b23186f333f79fd2b520e94acd73da001b4",
             "media_type": "text/plain",
             "locator": "oliver-migration://migration-row-2026-0222/events/artifacts/pr55_checker_replay.json"
           }
         ],
         "reason_code": "legacy-state-transition-SUSPENDED-to-VERIFIED-reproduced"
       },
-      "signature": "b5498b7bd765ed1ff08acd9401b62b4312accd3be166cf16feb6c5a9cd632882af71e5e855dbd75c9e16e7c96592910457d29c8c7dc85c14a592a1ef5b18f50e",
-      "event_hash": "e951dd0edcdb1639caaaa66be4cc19b3b535954aac0c08c49bd451eef56da332"
+      "signature": "f0d80b4def3f1e7dddea32ba5900a0a91eaa6094b71ad9bb5e95a33b30530597e8e88fd106ed60e0bb22e7cc35e23e3f8e11794fa199db7953220b623509b00f",
+      "event_hash": "6564479ea496824ecacf3b137250e4ef9f870b9b9aa0fc33c3663b34927b3a68"
     }
   ]
 }
