@@ -1,0 +1,10 @@
+{
+  "exit_code": 0,
+  "raw_stdout_bytes": 1111,
+  "raw_stdout_sha256": "3e3ba26bc4989ece25683942ce2004964136d7b9383f95f770fa7ad246fb626b",
+  "lf_stdout_bytes": 1111,
+  "lf_stdout_sha256": "3e3ba26bc4989ece25683942ce2004964136d7b9383f95f770fa7ad246fb626b",
+  "card_stdout_sha256": "3e3ba26bc4989ece25683942ce2004964136d7b9383f95f770fa7ad246fb626b",
+  "last_line": "RESULT: P1_STATIC_O_N2_BOUND_RECOMPUTED",
+  "environment": "python 3.13.12 windows, stdlib only"
+}
