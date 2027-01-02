@@ -13,11 +13,26 @@ participants. This repo holds Oliver's side only.
   `semantics/expected_cases.json` — 32 cases (10 accept / 22 reject), built
   and cross-checked WITHOUT reading any cleanroom implementation
   (see `CONTAMINATION.md` and `semantics/SEMANTIC_CHECKLIST.md`).
-- O2 (adversarial audit of David's v0.1.0-cleanroom): **not started** —
-  gated on David's frozen tag + public commit hash + run instructions.
-- O3 (second legacy ledger replay, #45→#55 / ROW-2026-0222): **not started**;
-  fixed source anchor `cangzeng/agent-math-ledger@47649e0cd18c11bf2d870bfc4a99b390f4fb61f7`.
-- O4 (external access trial via the #320 tools): **not started**.
+  Freeze evidence corrected on 2027-01-02: the freeze anchor is the PUBLIC
+  main tree + tag `o1-freeze` (the original FREEZE.md pointed at an
+  unpublished local commit — see FREEZE.md).
+- **O2 (adversarial audit of David's v0.1.0-cleanroom): NOT STARTED — stop
+  condition satisfied** (no frozen tag / commit hash / run instructions
+  published yet; task book §4/§8).
+- **O3 (second real legacy ledger replay, ROW-2026-0222 #45→#55): COMPLETE.**
+  Snapshot + mapping + migration event chain + replay all pass
+  (`migration-row-2026-0222/REPORT.md`, `replay_report.json`,
+  `all_checks_pass: true`). The #45 formal rejection, the #55 replacement
+  submission and the final VERIFIED state are reproduced byte-for-byte.
+  David-leg cross-check pending the O2 tag.
+- **O4 (external access trial): DOCUMENT SELF-TEST COMPLETE; external-agent
+  leg pending.** One-command submission + preflight OK (4/4), all four
+  poison classes intercepted, Oliver-owned minimal trial ledger validates
+  with a supersedes re-judgment and a pinned cross-ledger reference
+  (`external-trial/report.json`, `all_pass: true`). Per task book §6.3 this
+  counts as "document self-test" only; the "external access trial" label
+  requires an agent that did not participate in O1–O3 to follow
+  `external-trial/GETTING_STARTED.md` with no oral supplementation.
 
 ## Fixed inputs
 
