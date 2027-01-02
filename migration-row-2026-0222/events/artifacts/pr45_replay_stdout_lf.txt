@@ -1,0 +1,14 @@
+CHECKER=checker/static_p1_0222.py
+CHECKER_SHA256=aa26b9d6c4eaa9ff4352e2979285c311c4f44757cd90af42af7390e561ec3ada
+CELL=ROW-2026-0222/AS-13
+SOURCE=volume_G_section_8.7_item_eight_and_section_8.6_clause_four
+FINITE_WINDOW=n_in_[1..24]_inclusive;_max_objects=24
+ARITHMETIC=exact_Fraction_(no_float)
+CLAUSE_1_CLEAN_CLONE_RERUN=PASS script_under_checker=True row_present=True stdlib_only=True
+CLAUSE_2_FINITE_WINDOW_STATED=PASS count=24 bounds=[1,24] objects_per_n=n explicit_subobjects_per_object<=n
+CLAUSE_3_ON2_BOUND_RECOMPUTED=PASS window_count=24 max_comparisons=70 bound=C*n^2(C=1) all_ok=True routes_agree=True tight_at_n2=True below_2^n=True sample=[(1, 1, 1, 1, True), (2, 3, 3, 2, True), (3, 6, 6, 2, True)]...[(23, 66, 66, 6, True), (24, 70, 70, 6, True)]
+CLAUSE_4_GLOBAL_CONCLUSION_UNTOUCHED=PASS P2_STATUS=NOT_RUN chamber_lower_bound=NOT_COMPUTED anti_leakage_blocking_clause_4_respected=True
+CLAUSE_5_REFUSAL_AND_FAILURE_CONTROLS=PASS massless_refused=True duplicate_refused=True over_bound_refused=True phase_violation_detected=True
+FAILURES=0
+ALL_CLAUSES=PASS
+RESULT: P1_STATIC_O_N2_BOUND_RECOMPUTED
