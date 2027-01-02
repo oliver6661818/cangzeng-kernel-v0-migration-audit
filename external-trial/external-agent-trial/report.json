@@ -1,0 +1,68 @@
+{
+  "trial": "fresh-trial-agent O4-equivalent self-test",
+  "legs": {
+    "1_generator_and_local_gate": {
+      "submission_files_present": true,
+      "generator_selftest": {
+        "rc": 0,
+        "pass": true
+      },
+      "preflight_selftest": {
+        "rc": 0,
+        "pass": true
+      },
+      "preflight_staging": {
+        "rc": 0,
+        "pass": true,
+        "tail": [
+          "RESULT: PREFLIGHT OK"
+        ]
+      },
+      "pass": true
+    },
+    "2_four_poison_classes_intercepted": {
+      "1_bom_in_stdout": {
+        "caught": true,
+        "failing_checks": "line_endings"
+      },
+      "2_lf_to_crlf": {
+        "caught": true,
+        "failing_checks": "line_endings"
+      },
+      "3_stdout_edited_stale_sha": {
+        "caught": true,
+        "failing_checks": "line_endings"
+      },
+      "4a_checker_binding_stale": {
+        "caught": true,
+        "failing_checks": "anchors"
+      },
+      "4b_anchor_commit_missing": {
+        "caught": true,
+        "failing_checks": "anchors"
+      },
+      "pass": true
+    },
+    "3_minimal_trial_ledger": {
+      "validation_errors": [],
+      "accepted": true,
+      "cross_ledger_depends_on_pinned": true,
+      "supersedes_appended_not_edited": true,
+      "effective_verdict_after_supersedes": "UNDECIDED",
+      "pass": true
+    },
+    "4_main_ledger_untouched": {
+      "trial_tree": "external-trial/external-agent-trial/ (all my outputs)",
+      "trial_ledger_file": "external-agent-trial/minimal_ledger/ledger.json",
+      "checkout_modifications": [
+        "submissions/ROW-2026-0469/T1-recompute/command.txt",
+        "submissions/ROW-2026-0469/T1-recompute/origin.json",
+        "submissions/ROW-2026-0469/T1-recompute/receipt.json"
+      ],
+      "checkout_matches_pre_existing": true,
+      "main_ledger_writes": 0,
+      "pass": true
+    }
+  },
+  "all_pass": true
+}
