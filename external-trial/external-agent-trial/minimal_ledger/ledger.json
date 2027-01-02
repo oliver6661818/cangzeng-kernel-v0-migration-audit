@@ -1,0 +1,212 @@
+{
+  "ledger_id": "fresh-trial-agent-ledger-0469",
+  "events": [
+    {
+      "schema": "cangzeng.kernel.event/v0",
+      "ledger_id": "fresh-trial-agent-ledger-0469",
+      "seq": 1,
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "namespace": "evidence",
+      "kind": "key_rotated",
+      "actor_key_id": "key:trial-trial-fresh",
+      "timestamp": "2027-01-02T02:48:25Z",
+      "payload": {
+        "new_key": {
+          "key_id": "key:trial-trial-fresh",
+          "alg": "ed25519",
+          "public_key": "0d5ab7b451b29a4aa1bc129637ce404e1e91d44ea676478198da38f8bea704ac",
+          "fingerprint": "680b0f5b3fa721c276fe5dcfbc9e24b0e17b47d5a3d95aed7515500a9fd2aeaf"
+        },
+        "previous_key_id": null,
+        "reason_code": "genesis",
+        "new_key_proof": "b2df10491874207881c274a5e6f796732980ba0962023cde073224730b6d296a8c3ad23ada3d15cf5ae93988ef8f8368c7fee3da744231143692fa789985cd05"
+      },
+      "signature": "9c634fa22dca1827574c8481c7d697ee5393b5438fabc26bc5abfd4414cabe8a6496677b92c25b6610f69d5ef6f531a675839f10645025fca62d95967fb30a0b",
+      "event_hash": "665dc8ed33824aacc926d4145b47bcc9de897dc90aad04ef1a42706c9bc4a2bb"
+    },
+    {
+      "schema": "cangzeng.kernel.event/v0",
+      "ledger_id": "fresh-trial-agent-ledger-0469",
+      "seq": 2,
+      "prev_hash": "665dc8ed33824aacc926d4145b47bcc9de897dc90aad04ef1a42706c9bc4a2bb",
+      "namespace": "verdict",
+      "kind": "task_defined",
+      "actor_key_id": "key:trial-trial-fresh",
+      "timestamp": "2027-01-02T02:48:26Z",
+      "payload": {
+        "task_id": "wo035-row-2026-0469-trial",
+        "statement": {
+          "sha256": "6fa7d406ab321c20de6b5c597161f1a63530cbe4b73ab02a4a656bae471c4d48",
+          "media_type": "text/plain; charset=utf-8",
+          "locator": "fresh-trial://external-agent-trial/artifacts/trial_statement.md"
+        },
+        "inputs": [
+          {
+            "sha256": "3c903f30f9ffb29c49e6a48d7bea1717e9360b7b285f050e5d8d5fb29a078b5e",
+            "media_type": "text/plain; charset=utf-8",
+            "locator": "fresh-trial://rows/ROW-2026-0469.json"
+          }
+        ],
+        "predicate": {
+          "sha256": "9357b18ae1bef04229aba752956ad9a4becca726b922325ed3972921c1f011d1",
+          "media_type": "text/plain; charset=utf-8",
+          "locator": "fresh-trial://external-agent-trial/artifacts/trial_predicate.md"
+        },
+        "evaluator_id": "eval.fresh-trial.row-2026-0469.t1",
+        "evaluator_version": "v1",
+        "resource_bounds": {
+          "dfas_checked_total": 1054472
+        }
+      },
+      "signature": "5725bea803f9e5d9c7e3ce2027995d2084520b15bc79290daedd9489ea2151b289ee50475bd7e34c2e082a6c06895ed4af2b2df7a901786c9deb7650a1336f0b",
+      "event_hash": "dfe9bb7d8fc091f8c5dcf9680fcf740efe347e0735ccbec15898e30df53c03df"
+    },
+    {
+      "schema": "cangzeng.kernel.event/v0",
+      "ledger_id": "fresh-trial-agent-ledger-0469",
+      "seq": 3,
+      "prev_hash": "dfe9bb7d8fc091f8c5dcf9680fcf740efe347e0735ccbec15898e30df53c03df",
+      "namespace": "verdict",
+      "kind": "submission_registered",
+      "actor_key_id": "key:trial-trial-fresh",
+      "timestamp": "2027-01-02T02:48:27Z",
+      "payload": {
+        "submission_id": "fresh-trial-sub-001",
+        "task_ref": {
+          "event_id": "evt:dfe9bb7d8fc091f8c5dcf9680fcf740efe347e0735ccbec15898e30df53c03df",
+          "event_hash": "dfe9bb7d8fc091f8c5dcf9680fcf740efe347e0735ccbec15898e30df53c03df"
+        },
+        "artifacts": [
+          {
+            "sha256": "757912e1a8d041cc856e2a680a41bf149f2210bd710b974d2cb41bf1c78bf66b",
+            "media_type": "text/plain; charset=utf-8",
+            "locator": "fresh-trial://checker/proof_order_x_complete_automata.py"
+          }
+        ]
+      },
+      "signature": "928f003e223381210c84d1139131b0f4c8b35a8cbb8da341f0270ddcc440c7dfbe67ffc8940ac01bfac75af9130fb1df997ff36624de26429c4e78ecbe9ee208",
+      "event_hash": "7d5f85b2a7e4d0045bd502497d25d410ef117552518abb058664e8dc5c8f5666"
+    },
+    {
+      "schema": "cangzeng.kernel.event/v0",
+      "ledger_id": "fresh-trial-agent-ledger-0469",
+      "seq": 4,
+      "prev_hash": "7d5f85b2a7e4d0045bd502497d25d410ef117552518abb058664e8dc5c8f5666",
+      "namespace": "verdict",
+      "kind": "receipt_recorded",
+      "actor_key_id": "key:trial-trial-fresh",
+      "timestamp": "2027-01-02T02:48:28Z",
+      "payload": {
+        "receipt_id": "fresh-trial-receipt-001",
+        "task_ref": {
+          "event_id": "evt:dfe9bb7d8fc091f8c5dcf9680fcf740efe347e0735ccbec15898e30df53c03df",
+          "event_hash": "dfe9bb7d8fc091f8c5dcf9680fcf740efe347e0735ccbec15898e30df53c03df"
+        },
+        "submission_ref": {
+          "event_id": "evt:7d5f85b2a7e4d0045bd502497d25d410ef117552518abb058664e8dc5c8f5666",
+          "event_hash": "7d5f85b2a7e4d0045bd502497d25d410ef117552518abb058664e8dc5c8f5666"
+        },
+        "artifacts": [
+          {
+            "sha256": "0c62871e00df919309770fd10f9fe11535b86d91f94e16976b3b343aa0b9ab4d",
+            "media_type": "text/plain; charset=utf-8",
+            "locator": "fresh-trial://submissions/ROW-2026-0469/T1-recompute/receipt.json"
+          }
+        ],
+        "exit_code": 0,
+        "raw_output": {
+          "sha256": "fa6d60ba7c87e11be0be5a983dfd57ab8d945dc06a60136bb43c9ee6cf6599a5",
+          "media_type": "text/plain; charset=utf-8",
+          "locator": "fresh-trial://submissions/ROW-2026-0469/T1-recompute/stdout.txt"
+        },
+        "environment_digest": "sha256:98845522de8e735d90535b2aee6fbbcb50cae1ec5f3387d0a463be2f9b43d9ec",
+        "evaluator_id": "eval.fresh-trial.row-2026-0469.t1",
+        "evaluator_version": "v1"
+      },
+      "signature": "397433cab0d3a066f161d3b8c31b52efc485c22348bd2b9596a3a0bb3cabced96fb32d48a45c58e1af2971f4e7c7abb1b5e05f5e29de3e55b8172b85649f4e03",
+      "event_hash": "f1425dfa0e1cd4fa977f1610a9473e9940336e13df0656eca1ab1253e5f6ccd4"
+    },
+    {
+      "schema": "cangzeng.kernel.event/v0",
+      "ledger_id": "fresh-trial-agent-ledger-0469",
+      "seq": 5,
+      "prev_hash": "f1425dfa0e1cd4fa977f1610a9473e9940336e13df0656eca1ab1253e5f6ccd4",
+      "namespace": "verdict",
+      "kind": "verdict_issued",
+      "actor_key_id": "key:trial-trial-fresh",
+      "timestamp": "2027-01-02T02:48:29Z",
+      "payload": {
+        "verdict_id": "fresh-trial-verdict-001",
+        "task_ref": {
+          "event_id": "evt:dfe9bb7d8fc091f8c5dcf9680fcf740efe347e0735ccbec15898e30df53c03df",
+          "event_hash": "dfe9bb7d8fc091f8c5dcf9680fcf740efe347e0735ccbec15898e30df53c03df"
+        },
+        "submission_ref": {
+          "event_id": "evt:7d5f85b2a7e4d0045bd502497d25d410ef117552518abb058664e8dc5c8f5666",
+          "event_hash": "7d5f85b2a7e4d0045bd502497d25d410ef117552518abb058664e8dc5c8f5666"
+        },
+        "receipt_ref": {
+          "event_id": "evt:f1425dfa0e1cd4fa977f1610a9473e9940336e13df0656eca1ab1253e5f6ccd4",
+          "event_hash": "f1425dfa0e1cd4fa977f1610a9473e9940336e13df0656eca1ab1253e5f6ccd4"
+        },
+        "result": "PASS",
+        "evidence_refs": [
+          {
+            "sha256": "fa6d60ba7c87e11be0be5a983dfd57ab8d945dc06a60136bb43c9ee6cf6599a5",
+            "media_type": "text/plain; charset=utf-8",
+            "locator": "fresh-trial://submissions/ROW-2026-0469/T1-recompute/stdout.txt"
+          },
+          {
+            "sha256": "0c62871e00df919309770fd10f9fe11535b86d91f94e16976b3b343aa0b9ab4d",
+            "media_type": "text/plain; charset=utf-8",
+            "locator": "fresh-trial://submissions/ROW-2026-0469/T1-recompute/receipt.json"
+          }
+        ],
+        "reason_code": "trial-run-reproduced"
+      },
+      "depends_on": [
+        {
+          "ledger_id": "oliver-migration-0222",
+          "event_id": "evt:c7394ef5dbcb60b9de2276dde85baa78c1d6af87c36605ab1a13aadd54d1e69b",
+          "event_hash": "c7394ef5dbcb60b9de2276dde85baa78c1d6af87c36605ab1a13aadd54d1e69b"
+        }
+      ],
+      "signature": "3dfb45cecd1ef3f6b9b55ee866e7a20c706a4b3666819d369557e5609708f2a61a9e174a2e98ff573fcf2ef61f1fee469d9aa6c17397c108d9d039053db45a0f",
+      "event_hash": "eb4459d22c86d1dcc41d3c6f0145f672fab85c71c29e1371b4d65bf8478f6e39"
+    },
+    {
+      "schema": "cangzeng.kernel.event/v0",
+      "ledger_id": "fresh-trial-agent-ledger-0469",
+      "seq": 6,
+      "prev_hash": "eb4459d22c86d1dcc41d3c6f0145f672fab85c71c29e1371b4d65bf8478f6e39",
+      "namespace": "verdict",
+      "kind": "verdict_issued",
+      "actor_key_id": "key:trial-trial-fresh",
+      "timestamp": "2027-01-02T02:48:30Z",
+      "payload": {
+        "verdict_id": "fresh-trial-verdict-002",
+        "task_ref": {
+          "event_id": "evt:dfe9bb7d8fc091f8c5dcf9680fcf740efe347e0735ccbec15898e30df53c03df",
+          "event_hash": "dfe9bb7d8fc091f8c5dcf9680fcf740efe347e0735ccbec15898e30df53c03df"
+        },
+        "submission_ref": {
+          "event_id": "evt:7d5f85b2a7e4d0045bd502497d25d410ef117552518abb058664e8dc5c8f5666",
+          "event_hash": "7d5f85b2a7e4d0045bd502497d25d410ef117552518abb058664e8dc5c8f5666"
+        },
+        "receipt_ref": {
+          "event_id": "evt:f1425dfa0e1cd4fa977f1610a9473e9940336e13df0656eca1ab1253e5f6ccd4",
+          "event_hash": "f1425dfa0e1cd4fa977f1610a9473e9940336e13df0656eca1ab1253e5f6ccd4"
+        },
+        "result": "UNDECIDED",
+        "evidence_refs": [],
+        "reason_code": "evaluator-revision-pending-recheck",
+        "supersedes": {
+          "event_id": "evt:eb4459d22c86d1dcc41d3c6f0145f672fab85c71c29e1371b4d65bf8478f6e39",
+          "event_hash": "eb4459d22c86d1dcc41d3c6f0145f672fab85c71c29e1371b4d65bf8478f6e39"
+        }
+      },
+      "signature": "ec760163ae4ee114eefcd590e2511d5b79b78351e6d29c44be27e5955ec93d8776800253b48f953199e30c8d0ba9c60b6b9cf934b81dcace2e31a5fbb78b890e",
+      "event_hash": "9f7ac7dfe64927358b2ec1ba03e3821ea9beba1225b7ef1ed977c3126e9c1e86"
+    }
+  ]
+}
