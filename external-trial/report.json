@@ -1,0 +1,44 @@
+{
+  "trial": "O4 external-access self-test",
+  "legs": {
+    "1_generator_and_local_gate": {
+      "submission_files_present": true,
+      "preflight_selftest": {
+        "rc": 0,
+        "pass": true
+      },
+      "preflight_root": {
+        "rc": 0,
+        "pass": true,
+        "tail": [
+          "RESULT: PREFLIGHT OK"
+        ]
+      },
+      "pass": true
+    },
+    "2_four_poison_classes_intercepted": {
+      "1_bom_in_stdout": true,
+      "2_lf_to_crlf": true,
+      "3_stdout_edited_stale_sha": true,
+      "4a_checker_binding_stale": true,
+      "4b_anchor_commit_missing": true,
+      "note": "poison 3 was first mis-injected (target string absent in this stdout); re-run with a real string, see friction_log.md",
+      "pass": true
+    },
+    "3_minimal_trial_ledger": {
+      "validation_errors": [],
+      "accepted": true,
+      "cross_ledger_depends_on_pinned": true,
+      "supersedes_appended_not_edited": true,
+      "effective_verdict_after_supersedes": "UNDECIDED",
+      "pass": true
+    },
+    "4_main_ledger_untouched": {
+      "trial_tree": "external-trial/trial-checkout/ (local checkout, never pushed)",
+      "trial_ledger_file": "external-trial/minimal_ledger/ledger.json (Oliver-owned ledger_id)",
+      "main_ledger_writes": 0,
+      "pass": true
+    }
+  },
+  "all_pass": true
+}
