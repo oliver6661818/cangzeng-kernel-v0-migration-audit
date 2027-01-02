@@ -101,11 +101,14 @@ Replay (`replay.py --check`, engine = the O1 independent validator):
   or that David's implementation accepts it (that comparison is O2, gated on
   the frozen cleanroom tag).
 
-## 7. Known limitation
+## 7. Three-way cross-implementation comparison (§5.4) — COMPLETE
 
-The three-way cross-implementation comparison required by §5.4 ("Oliver's
-replayer, David's frozen cleanroom implementation, existing Python/Node
-validators") is **incomplete by one third**: David's implementation has no
-frozen tag yet (O2 stop condition). The Oliver-validator leg is done; the
-David leg starts the moment the tag lands; the reference Python/Node
-cross-check is recorded as pending in the same report.
+| verifier | result on the 6-event migration chain |
+|---|---|
+| Oliver's independent validator (`semantics/check_cases.py`) | accepted, 0 errors, state matches (replay_report.json) |
+| David's frozen cleanroom `v0.1.1-cleanroom` (Go, CLI `--events`) | **valid=true, exit 0** (auditor re-run via `audit/runners/run_audit.py`, 2027-01-02) |
+| frozen Python reference verifier | accepted (independently re-run by the external reviewer, 2027-01-02) |
+
+All three agree: 6 events, two submissions, one receipt, one PASS verdict,
+no withdrawal, no `migration_declared`. The §5.4 three-way comparison is
+complete.
