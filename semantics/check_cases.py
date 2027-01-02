@@ -514,6 +514,10 @@ class LogValidator:
             if sub_id and receipt_sub and sub_id != receipt_sub:
                 errs.append(("E_VERDICT", "event %d verdict chain mismatch: receipt belongs to "
                              "another submission" % idx))
+            verdict_task = self._task_of(t_ref, errs, idx)
+            if sub_id and verdict_task and self.sub_task.get(sub_id) != verdict_task:
+                errs.append(("E_VERDICT", "event %d verdict chain mismatch: task_ref != the "
+                             "submission's task" % idx))
             sup = p.get("supersedes")
             chain = self.verdict_subs.setdefault(sub_id, []) if sub_id else []
             if sup is not None:
