@@ -1,0 +1,62 @@
+{
+  "replay_of": "ROW-2026-0222 / AS-13 migration (PR #45 -> #55)",
+  "source_anchor": "47649e0cd18c11bf2d870bfc4a99b390f4fb61f7",
+  "validator": "semantics/check_cases.py LogValidator (independent O1 engine)",
+  "validation_errors": [],
+  "accepted": true,
+  "state": {
+    "ledger_id": "oliver-migration-0222",
+    "events": 6,
+    "active_key_id": "key:migration-mig-0222",
+    "task_ids": [
+      "row-2026-0222-as13-A1"
+    ],
+    "submission_ids": [
+      "sub-45-formal-rejected",
+      "sub-55-merged"
+    ],
+    "receipt_ids": [
+      "receipt-55-reproduced"
+    ],
+    "verdict_ids": [
+      "verdict-55-pass"
+    ],
+    "active_verdicts": {
+      "sub-55-merged": {
+        "verdict_id": "verdict-55-pass",
+        "result": "PASS",
+        "verdict_event_hash": "e951dd0edcdb1639caaaa66be4cc19b3b535954aac0c08c49bd451eef56da332"
+      }
+    },
+    "revoked_event_hashes": [],
+    "migrations": []
+  },
+  "expected_state_matches": {
+    "ledger_id": true,
+    "events": true,
+    "active_key_id": true,
+    "task_ids": true,
+    "submission_ids": true,
+    "receipt_ids": true,
+    "verdict_ids": true,
+    "active_verdicts": true,
+    "revoked_event_hashes": true,
+    "migrations": true
+  },
+  "legacy_semantic_checks": {
+    "formal_rejection_not_translated_to_FAIL": true,
+    "replacement_submission_does_not_overwrite_first": true,
+    "no_supersedes_event_in_log": true,
+    "no_withdrawal_events_invented": true,
+    "final_state_matches_legacy_VERIFIED": true,
+    "stdout_sha256_reproduced_from_row_card": true,
+    "pr45_verdict_reproduced_from_pr_tree": true
+  },
+  "all_checks_pass": true,
+  "migration_key_public_only": {
+    "key_id": "key:migration-mig-0222",
+    "fingerprint": "72e9e74e0f3fd12c804d19a798640b015ac7d6eb5e2b1c306a24ffd085d1764e",
+    "note": "seed is local-only (.migration_keys/, git-ignored)"
+  },
+  "unmapped_fields_count": 5
+}
