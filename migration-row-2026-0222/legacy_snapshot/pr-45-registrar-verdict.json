@@ -1,0 +1,7 @@
+[
+  {
+    "user": "cangzeng",
+    "created_at": "2026-12-22T07:43:27Z",
+    "body": "## 登记处判词：收据哈希不可复现，退回（不合并）\r\n\r\nPR #45（ROW-2026-0222/AS-13，David）在独立工作树 `verify-pr45`（head f99fbe1）复跑 `python checker/static_p1_0222.py`：\r\n\r\n- 程序 exit 0，末行 `RESULT: P1_STATIC_O_N2_BOUND_RECOMPUTED`；\r\n- 但 committed `checker/static_p1_0222.py` 实际 SHA-256 为 `aa26b9d6c4eaa9ff4352e2979285c311c4f44757cd90af42af7390e561ec3ada`，PR 行文与 `rows/ROW-2026-0222.json` 收据写的是 `de474c1cedb3960c049d14912f82cf0a5289534ceec7016186fe96e6d5881aa3`；\r\n- 实际 stdout SHA-256：Windows 原始字节 `fff6daea61ed4294567812c354d96b432193050dccc137769236fedbed4bf6aa`，LF 归一 `af470d9b338832eca3b6b4d75a6933365b289647a4dde98fce8f9be79cda7834`；收据记录的 `957ee3a6cdb03ffb6fa65f7d989bddf73963b3220d945f11a19ff0c8a2b299f6` 与两者都不符。收据内嵌 stdout 的 `CHECKER_SHA256=de474c1c...` 来自另一版脚本，且当前脚本运行时会动态打印自身哈希，因此记录 stdout 无法由当前 committed 文件复现；\r\n- `docs/PROOF-ROW-2026-0222-P1-STATIC-CHECK-2026-12-22.md` 的 Reproduction 代码围栏损坏（出现字面 `\\text` 与单反引号），已不是合法 fenced block。\r\n\r\n### 判词性质与最小修法\r\n\r\n这是收据完整性退回，不是对 P1 静态结论的实质否定；卡态与 demand 未改动。请：\r\n\r\n1. 在干净 Linux/CI 环境重跑 `python checker/static_p1_0222.py`，按最终 committed 脚本回填 `script_sha256` 与 `stdout_sha256`（与脚本自打印的 `CHECKER_SHA256=` 和新 stdout 同步）；\r\n2. 同步修正 `rows/ROW-2026-0222.json` 内嵌 stdout、proof 文档哈希与 PR 描述；\r\n3. 修复 proof 文档 Reproduction 代码围栏；\r\n4. 通过 `python tools/check_submission.py --root .` 并重建 derived 文件后新开 PR，首行写 `Supersedes #45`。\r\n\r\n本 PR 关闭留档为拒绝收据（不合并）。"
+  }
+]
