@@ -1,0 +1,217 @@
+{
+  "ledger_id": "fresh-trial-agent2-ledger-001",
+  "events": [
+    {
+      "schema": "cangzeng.kernel.event/v0",
+      "ledger_id": "fresh-trial-agent2-ledger-001",
+      "seq": 1,
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "namespace": "evidence",
+      "kind": "key_rotated",
+      "actor_key_id": "key:trial-fresh-trial-2",
+      "timestamp": "2027-01-02T06:30:07Z",
+      "payload": {
+        "new_key": {
+          "key_id": "key:trial-fresh-trial-2",
+          "alg": "ed25519",
+          "public_key": "2ea0f59f8a8c936da745593d096a438f19e4220fc514e50a00f48f62d0d5eb03",
+          "fingerprint": "5fa7e77207e0f7e7d28740072890efc7a8e522abd0c052b7f496e25f40a8ce84"
+        },
+        "previous_key_id": null,
+        "reason_code": "genesis",
+        "new_key_proof": "88f9ced6c383a8263feda86274ef7661e591aec94309b815bdfbbdca2eab48dc44dd59f18968b2f9d032210396b59807189bb20bb188b5e80430b0e5d4e5610f"
+      },
+      "signature": "fa087e4eddd7590552e9257ae041ef76a0c5a56ff47bee6ac1222b40ab9e5b4b845c74939a30941e0fe377169ddb7ed6db88984f1fa0dfad4b4407bd33d4420f",
+      "event_hash": "ec24eb7d17d185d946025dc77c8e43a949aabccab77b1d8a20c9173f81b48966"
+    },
+    {
+      "schema": "cangzeng.kernel.event/v0",
+      "ledger_id": "fresh-trial-agent2-ledger-001",
+      "seq": 2,
+      "prev_hash": "ec24eb7d17d185d946025dc77c8e43a949aabccab77b1d8a20c9173f81b48966",
+      "namespace": "verdict",
+      "kind": "task_defined",
+      "actor_key_id": "key:trial-fresh-trial-2",
+      "timestamp": "2027-01-02T06:30:08Z",
+      "payload": {
+        "task_id": "fresh-trial-2-row-2026-0469-t1",
+        "statement": {
+          "sha256": "4415b3c532b745f1e4f06d5a6fa3c26203d70dcc8485f9fd5c4f56d1c6191711",
+          "media_type": "text/plain; charset=utf-8",
+          "locator": "fresh-trial-2://artifacts/trial_statement.md"
+        },
+        "inputs": [
+          {
+            "sha256": "3c903f30f9ffb29c49e6a48d7bea1717e9360b7b285f050e5d8d5fb29a078b5e",
+            "media_type": "text/plain",
+            "locator": "fresh-trial-2://staging-ledger-tree/rows/ROW-2026-0469.json"
+          }
+        ],
+        "predicate": {
+          "sha256": "92a501880ae8a020115f4cb5c765d44d2722b7d5620ef27655a78c925ba4bcab",
+          "media_type": "text/plain; charset=utf-8",
+          "locator": "fresh-trial-2://artifacts/trial_predicate.md"
+        },
+        "evaluator_id": "eval.proof-order-x-complete-automata",
+        "evaluator_version": "v1",
+        "resource_bounds": {
+          "checked_total": 1054472
+        }
+      },
+      "signature": "6e8760de6170bdd5c5ba6440f5ef5bd1cffc1241954a50885ce14807b5f23bbf87409fa261a1a8467638f665939ddfedfc4946bc928a9bd3a34395426608f607",
+      "event_hash": "6ed98c3c5f0632fd5057f878826342116ab8edd884e987205d37a82f1dee779f"
+    },
+    {
+      "schema": "cangzeng.kernel.event/v0",
+      "ledger_id": "fresh-trial-agent2-ledger-001",
+      "seq": 3,
+      "prev_hash": "6ed98c3c5f0632fd5057f878826342116ab8edd884e987205d37a82f1dee779f",
+      "namespace": "verdict",
+      "kind": "submission_registered",
+      "actor_key_id": "key:trial-fresh-trial-2",
+      "timestamp": "2027-01-02T06:30:09Z",
+      "payload": {
+        "submission_id": "fresh-trial-2-sub-001",
+        "task_ref": {
+          "event_id": "evt:6ed98c3c5f0632fd5057f878826342116ab8edd884e987205d37a82f1dee779f",
+          "event_hash": "6ed98c3c5f0632fd5057f878826342116ab8edd884e987205d37a82f1dee779f"
+        },
+        "artifacts": [
+          {
+            "sha256": "757912e1a8d041cc856e2a680a41bf149f2210bd710b974d2cb41bf1c78bf66b",
+            "media_type": "text/plain",
+            "locator": "fresh-trial-2://staging-ledger-tree/checker/proof_order_x_complete_automata.py"
+          },
+          {
+            "sha256": "0e9a7be1b2b5782567a348002c3b31d268434072fd6339c72aa28147aba2a877",
+            "media_type": "text/plain",
+            "locator": "fresh-trial-2://staging-ledger-tree/submissions/ROW-2026-0469/T1-recompute/origin.json"
+          }
+        ]
+      },
+      "signature": "52f6d800ba391635b041335aadd1d932b6f5ce3eed73dc046e2c8f0a6bb2c3b09293ee7d253a9f4599c8c24df6d946dc4ab3b53c829921697b03f7f20bca110f",
+      "event_hash": "f103445990405d453efc69bee5ac1d2aded31fd44107bc16218f79e0db65753f"
+    },
+    {
+      "schema": "cangzeng.kernel.event/v0",
+      "ledger_id": "fresh-trial-agent2-ledger-001",
+      "seq": 4,
+      "prev_hash": "f103445990405d453efc69bee5ac1d2aded31fd44107bc16218f79e0db65753f",
+      "namespace": "verdict",
+      "kind": "receipt_recorded",
+      "actor_key_id": "key:trial-fresh-trial-2",
+      "timestamp": "2027-01-02T06:30:10Z",
+      "payload": {
+        "receipt_id": "fresh-trial-2-receipt-001",
+        "task_ref": {
+          "event_id": "evt:6ed98c3c5f0632fd5057f878826342116ab8edd884e987205d37a82f1dee779f",
+          "event_hash": "6ed98c3c5f0632fd5057f878826342116ab8edd884e987205d37a82f1dee779f"
+        },
+        "submission_ref": {
+          "event_id": "evt:f103445990405d453efc69bee5ac1d2aded31fd44107bc16218f79e0db65753f",
+          "event_hash": "f103445990405d453efc69bee5ac1d2aded31fd44107bc16218f79e0db65753f"
+        },
+        "artifacts": [
+          {
+            "sha256": "dffeed0193223f2177e771602f15658692434db49f1e50ad4d82eccdd92f0ae6",
+            "media_type": "text/plain",
+            "locator": "fresh-trial-2://staging-ledger-tree/submissions/ROW-2026-0469/T1-recompute/receipt.json"
+          }
+        ],
+        "exit_code": 0,
+        "raw_output": {
+          "sha256": "fa6d60ba7c87e11be0be5a983dfd57ab8d945dc06a60136bb43c9ee6cf6599a5",
+          "media_type": "text/plain",
+          "locator": "fresh-trial-2://staging-ledger-tree/submissions/ROW-2026-0469/T1-recompute/stdout.txt"
+        },
+        "environment_digest": "sha256:31327556eebbd7b0ad152679ca2040a19dff049aad4e6087d8ee8592efeea728",
+        "evaluator_id": "eval.proof-order-x-complete-automata",
+        "evaluator_version": "v1"
+      },
+      "signature": "1243db084017d6ae14c5eadf08cf52dde404f5cd35a0a0690f27e2d8ab487f718a635933948b74c935ed456b4dafcd3b893a10045439ba15a252b7ad77e97505",
+      "event_hash": "e037fb9a67f127aa737da95b9f2a5459387098a0a3455dfbf219c1f0884a5994"
+    },
+    {
+      "schema": "cangzeng.kernel.event/v0",
+      "ledger_id": "fresh-trial-agent2-ledger-001",
+      "seq": 5,
+      "prev_hash": "e037fb9a67f127aa737da95b9f2a5459387098a0a3455dfbf219c1f0884a5994",
+      "namespace": "verdict",
+      "kind": "verdict_issued",
+      "actor_key_id": "key:trial-fresh-trial-2",
+      "timestamp": "2027-01-02T06:30:11Z",
+      "payload": {
+        "verdict_id": "fresh-trial-2-verdict-001",
+        "task_ref": {
+          "event_id": "evt:6ed98c3c5f0632fd5057f878826342116ab8edd884e987205d37a82f1dee779f",
+          "event_hash": "6ed98c3c5f0632fd5057f878826342116ab8edd884e987205d37a82f1dee779f"
+        },
+        "submission_ref": {
+          "event_id": "evt:f103445990405d453efc69bee5ac1d2aded31fd44107bc16218f79e0db65753f",
+          "event_hash": "f103445990405d453efc69bee5ac1d2aded31fd44107bc16218f79e0db65753f"
+        },
+        "receipt_ref": {
+          "event_id": "evt:e037fb9a67f127aa737da95b9f2a5459387098a0a3455dfbf219c1f0884a5994",
+          "event_hash": "e037fb9a67f127aa737da95b9f2a5459387098a0a3455dfbf219c1f0884a5994"
+        },
+        "result": "PASS",
+        "evidence_refs": [
+          {
+            "sha256": "fa6d60ba7c87e11be0be5a983dfd57ab8d945dc06a60136bb43c9ee6cf6599a5",
+            "media_type": "text/plain",
+            "locator": "fresh-trial-2://staging-ledger-tree/submissions/ROW-2026-0469/T1-recompute/stdout.txt"
+          },
+          {
+            "sha256": "dffeed0193223f2177e771602f15658692434db49f1e50ad4d82eccdd92f0ae6",
+            "media_type": "text/plain",
+            "locator": "fresh-trial-2://staging-ledger-tree/submissions/ROW-2026-0469/T1-recompute/receipt.json"
+          }
+        ],
+        "reason_code": "trial-run-reproduced"
+      },
+      "depends_on": [
+        {
+          "ledger_id": "oliver-migration-0222",
+          "event_id": "evt:c7394ef5dbcb60b9de2276dde85baa78c1d6af87c36605ab1a13aadd54d1e69b",
+          "event_hash": "c7394ef5dbcb60b9de2276dde85baa78c1d6af87c36605ab1a13aadd54d1e69b"
+        }
+      ],
+      "signature": "3cc2be73c84638a2f0f5c02cbb42e5d99d408e9c9651cfa46cea20822f728ac7f7356edf35e024a3d3e142a98ccefbe37b5a3f9867ce0449912f33e2a8e62007",
+      "event_hash": "9e0acf75ad6394a09394fb9af1898f96bd6a04c92d5e3d84a6ce781d4cb83cb2"
+    },
+    {
+      "schema": "cangzeng.kernel.event/v0",
+      "ledger_id": "fresh-trial-agent2-ledger-001",
+      "seq": 6,
+      "prev_hash": "9e0acf75ad6394a09394fb9af1898f96bd6a04c92d5e3d84a6ce781d4cb83cb2",
+      "namespace": "verdict",
+      "kind": "verdict_issued",
+      "actor_key_id": "key:trial-fresh-trial-2",
+      "timestamp": "2027-01-02T06:30:12Z",
+      "payload": {
+        "verdict_id": "fresh-trial-2-verdict-002",
+        "task_ref": {
+          "event_id": "evt:6ed98c3c5f0632fd5057f878826342116ab8edd884e987205d37a82f1dee779f",
+          "event_hash": "6ed98c3c5f0632fd5057f878826342116ab8edd884e987205d37a82f1dee779f"
+        },
+        "submission_ref": {
+          "event_id": "evt:f103445990405d453efc69bee5ac1d2aded31fd44107bc16218f79e0db65753f",
+          "event_hash": "f103445990405d453efc69bee5ac1d2aded31fd44107bc16218f79e0db65753f"
+        },
+        "receipt_ref": {
+          "event_id": "evt:e037fb9a67f127aa737da95b9f2a5459387098a0a3455dfbf219c1f0884a5994",
+          "event_hash": "e037fb9a67f127aa737da95b9f2a5459387098a0a3455dfbf219c1f0884a5994"
+        },
+        "result": "UNDECIDED",
+        "evidence_refs": [],
+        "reason_code": "evaluator-revision-pending-recheck",
+        "supersedes": {
+          "event_id": "evt:9e0acf75ad6394a09394fb9af1898f96bd6a04c92d5e3d84a6ce781d4cb83cb2",
+          "event_hash": "9e0acf75ad6394a09394fb9af1898f96bd6a04c92d5e3d84a6ce781d4cb83cb2"
+        }
+      },
+      "signature": "fac998f5727c7632fffaa2709f1c4dc927a6854e1b727915aad38d3bf88ec7f97b70716075fd02646f89f793f437450dbf79c680426e4379803f81115426e808",
+      "event_hash": "86ea2554528669ecc6e4c16e687dc4b1faf658d544773a5247c709d2e968238e"
+    }
+  ]
+}
