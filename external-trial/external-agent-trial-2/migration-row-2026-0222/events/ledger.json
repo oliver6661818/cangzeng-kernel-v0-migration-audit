@@ -1,0 +1,218 @@
+{
+  "ledger_id": "oliver-migration-0222",
+  "events": [
+    {
+      "schema": "cangzeng.kernel.event/v0",
+      "ledger_id": "oliver-migration-0222",
+      "seq": 1,
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "namespace": "evidence",
+      "kind": "key_rotated",
+      "actor_key_id": "key:migration-mig-0222",
+      "timestamp": "2027-01-02T01:52:42Z",
+      "payload": {
+        "new_key": {
+          "key_id": "key:migration-mig-0222",
+          "alg": "ed25519",
+          "public_key": "fb62f1232ba1e163e1039b281d169801b568ca8aaeb287397f4f594382ea2c43",
+          "fingerprint": "72e9e74e0f3fd12c804d19a798640b015ac7d6eb5e2b1c306a24ffd085d1764e"
+        },
+        "previous_key_id": null,
+        "reason_code": "genesis",
+        "new_key_proof": "d79d52d26407cdd8fc09827bbe6e40893ff447befa3614496d9672e473e75ba36d8d63898a937a4a02dd975bd4ecbd0cd2754fb474b1408c98e1ffa29ee0380e"
+      },
+      "signature": "62b678bff0bc065ac35fdfad4164563faef141aa2d23c58dd814ae91e298c513c3745070e7af49a774ff93b06987099e6799d1134c256dd2f19696382a1f5603",
+      "event_hash": "c7394ef5dbcb60b9de2276dde85baa78c1d6af87c36605ab1a13aadd54d1e69b"
+    },
+    {
+      "schema": "cangzeng.kernel.event/v0",
+      "ledger_id": "oliver-migration-0222",
+      "seq": 2,
+      "prev_hash": "c7394ef5dbcb60b9de2276dde85baa78c1d6af87c36605ab1a13aadd54d1e69b",
+      "namespace": "verdict",
+      "kind": "task_defined",
+      "actor_key_id": "key:migration-mig-0222",
+      "timestamp": "2027-01-02T01:52:43Z",
+      "payload": {
+        "task_id": "row-2026-0222-as13-A1",
+        "statement": {
+          "sha256": "748f171b8e47ae82eb97115e3af2e6ec20555793cbcc8c46033a002624d1d711",
+          "media_type": "text/plain; charset=utf-8",
+          "locator": "oliver-migration://migration-row-2026-0222/events/artifacts/as13_statement.md"
+        },
+        "inputs": [
+          {
+            "sha256": "60f5abcbc1da7fd15d7e296b4796f911d7cdb45f270612b5815366255a97746b",
+            "media_type": "text/plain",
+            "locator": "oliver-migration://migration-row-2026-0222/legacy_snapshot/rows/ROW-2026-0222.json"
+          }
+        ],
+        "predicate": {
+          "sha256": "e9d1d05092032ecb3635dfee59d83500b771de1173e5b7f2da82f53d4b309fea",
+          "media_type": "text/plain; charset=utf-8",
+          "locator": "oliver-migration://migration-row-2026-0222/events/artifacts/as13_predicate.md"
+        },
+        "evaluator_id": "eval.static-p1-0222",
+        "evaluator_version": "v1-2026-12-23",
+        "resource_bounds": {
+          "window_n_max": 24,
+          "checker_stdlib_only": 1
+        }
+      },
+      "signature": "6a59080d5938ece33f324d4c00be84099afc5fec841f71306387fc1f856544c4271a8030031faf1e0c98c19b6cd4960db181992dc0ceeb2cf53787ab96a2dc0a",
+      "event_hash": "7c27d3fc19c60bf3edbf25c126e8a720691b6d62805679243f60d70f075d2f48"
+    },
+    {
+      "schema": "cangzeng.kernel.event/v0",
+      "ledger_id": "oliver-migration-0222",
+      "seq": 3,
+      "prev_hash": "7c27d3fc19c60bf3edbf25c126e8a720691b6d62805679243f60d70f075d2f48",
+      "namespace": "verdict",
+      "kind": "submission_registered",
+      "actor_key_id": "key:migration-mig-0222",
+      "timestamp": "2027-01-02T01:52:44Z",
+      "payload": {
+        "submission_id": "sub-45-formal-rejected",
+        "task_ref": {
+          "event_id": "evt:7c27d3fc19c60bf3edbf25c126e8a720691b6d62805679243f60d70f075d2f48",
+          "event_hash": "7c27d3fc19c60bf3edbf25c126e8a720691b6d62805679243f60d70f075d2f48"
+        },
+        "artifacts": [
+          {
+            "sha256": "aa26b9d6c4eaa9ff4352e2979285c311c4f44757cd90af42af7390e561ec3ada",
+            "media_type": "text/plain",
+            "locator": "oliver-migration://migration-row-2026-0222/events/artifacts/pr45_checker_static_p1_0222.py"
+          },
+          {
+            "sha256": "482bf36475dae0bdbbbe9b8e820d6d938db3b27d06f6a26b558d64c324d9c1cb",
+            "media_type": "text/plain",
+            "locator": "oliver-migration://migration-row-2026-0222/events/artifacts/pr45_proof_doc.md"
+          },
+          {
+            "sha256": "41dfa2801ce51ebca189657b0703b222787b1a55cedaa74b6fb86b0125c5a128",
+            "media_type": "text/plain",
+            "locator": "oliver-migration://migration-row-2026-0222/events/artifacts/pr45_replay_result.json"
+          },
+          {
+            "sha256": "e11cc63d1df811ac3208b0a54b9bc52ca67cb6459f43e84685e5ec3d981e9531",
+            "media_type": "text/plain",
+            "locator": "oliver-migration://migration-row-2026-0222/events/artifacts/pr45_registrar_verdict.json"
+          }
+        ]
+      },
+      "signature": "2146a6c41b7db1a914ff93b559c65c3ed5184747e7cea29da5086d844e7e81fce76d801e2eb8b1c35f24431223fdb9355f9042e4ee5d1dd743fd862eda2d8c0a",
+      "event_hash": "e19115d8ed7d0f333e36fb45548067a1b9552764144d60fdd8b8fbf96e6dbcaf"
+    },
+    {
+      "schema": "cangzeng.kernel.event/v0",
+      "ledger_id": "oliver-migration-0222",
+      "seq": 4,
+      "prev_hash": "e19115d8ed7d0f333e36fb45548067a1b9552764144d60fdd8b8fbf96e6dbcaf",
+      "namespace": "verdict",
+      "kind": "submission_registered",
+      "actor_key_id": "key:migration-mig-0222",
+      "timestamp": "2027-01-02T01:52:45Z",
+      "payload": {
+        "submission_id": "sub-55-merged",
+        "task_ref": {
+          "event_id": "evt:7c27d3fc19c60bf3edbf25c126e8a720691b6d62805679243f60d70f075d2f48",
+          "event_hash": "7c27d3fc19c60bf3edbf25c126e8a720691b6d62805679243f60d70f075d2f48"
+        },
+        "artifacts": [
+          {
+            "sha256": "daaf76bc153d2a236a7916142d64fd39e25c1e37b0582358a48a801a15be6231",
+            "media_type": "text/plain",
+            "locator": "oliver-migration://migration-row-2026-0222/events/artifacts/pr55_checker_static_p1_0222.py"
+          },
+          {
+            "sha256": "c8b85803e6b2f291d29faf0e7874e1d610bd16e8241b33a68b25b691e069d177",
+            "media_type": "text/plain",
+            "locator": "oliver-migration://migration-row-2026-0222/events/artifacts/pr55_proof_doc.md"
+          }
+        ]
+      },
+      "signature": "f91e2810ab2874c6822aa98a1f706b92b96143f07b1ad5395027da2ab3c86bf56b3e396a7e9f80ffa18d3a2ad9c4e2cb01101666387f676a6fb4541f0be7b20e",
+      "event_hash": "204e4f353aab81f4ae5a0577e54077adff4c2e67b45ebe28ffebf5accc5a9735"
+    },
+    {
+      "schema": "cangzeng.kernel.event/v0",
+      "ledger_id": "oliver-migration-0222",
+      "seq": 5,
+      "prev_hash": "204e4f353aab81f4ae5a0577e54077adff4c2e67b45ebe28ffebf5accc5a9735",
+      "namespace": "verdict",
+      "kind": "receipt_recorded",
+      "actor_key_id": "key:migration-mig-0222",
+      "timestamp": "2027-01-02T01:52:45Z",
+      "payload": {
+        "receipt_id": "receipt-55-reproduced",
+        "task_ref": {
+          "event_id": "evt:7c27d3fc19c60bf3edbf25c126e8a720691b6d62805679243f60d70f075d2f48",
+          "event_hash": "7c27d3fc19c60bf3edbf25c126e8a720691b6d62805679243f60d70f075d2f48"
+        },
+        "submission_ref": {
+          "event_id": "evt:204e4f353aab81f4ae5a0577e54077adff4c2e67b45ebe28ffebf5accc5a9735",
+          "event_hash": "204e4f353aab81f4ae5a0577e54077adff4c2e67b45ebe28ffebf5accc5a9735"
+        },
+        "artifacts": [
+          {
+            "sha256": "7ff01c4f5a1f7b1ecae184880dbf7b23186f333f79fd2b520e94acd73da001b4",
+            "media_type": "text/plain",
+            "locator": "oliver-migration://migration-row-2026-0222/events/artifacts/pr55_checker_replay.json"
+          }
+        ],
+        "exit_code": 0,
+        "raw_output": {
+          "sha256": "3e3ba26bc4989ece25683942ce2004964136d7b9383f95f770fa7ad246fb626b",
+          "media_type": "text/plain",
+          "locator": "oliver-migration://migration-row-2026-0222/events/artifacts/pr55_replay_stdout_lf.txt"
+        },
+        "environment_digest": "sha256:1f72c3b39f5d5db951a64731c97714032d395e6c30b93fa5421d91c79e100d2c",
+        "evaluator_id": "eval.static-p1-0222",
+        "evaluator_version": "v1-2026-12-23"
+      },
+      "signature": "b15e97a3f8b47d35795ac2ecfa918c1de14d9a6f15fc1c9bb43ebfed050c0986166fdaec86225bebc97a24baefd2c72713af4edc35927dfdf43c51f3f0c62e03",
+      "event_hash": "15e11c6ff12c6db3d43f6096a9a08dc2fbf7cceacde8abf1f53a9ea35cdee016"
+    },
+    {
+      "schema": "cangzeng.kernel.event/v0",
+      "ledger_id": "oliver-migration-0222",
+      "seq": 6,
+      "prev_hash": "15e11c6ff12c6db3d43f6096a9a08dc2fbf7cceacde8abf1f53a9ea35cdee016",
+      "namespace": "verdict",
+      "kind": "verdict_issued",
+      "actor_key_id": "key:migration-mig-0222",
+      "timestamp": "2027-01-02T01:52:46Z",
+      "payload": {
+        "verdict_id": "verdict-55-pass",
+        "task_ref": {
+          "event_id": "evt:7c27d3fc19c60bf3edbf25c126e8a720691b6d62805679243f60d70f075d2f48",
+          "event_hash": "7c27d3fc19c60bf3edbf25c126e8a720691b6d62805679243f60d70f075d2f48"
+        },
+        "submission_ref": {
+          "event_id": "evt:204e4f353aab81f4ae5a0577e54077adff4c2e67b45ebe28ffebf5accc5a9735",
+          "event_hash": "204e4f353aab81f4ae5a0577e54077adff4c2e67b45ebe28ffebf5accc5a9735"
+        },
+        "receipt_ref": {
+          "event_id": "evt:15e11c6ff12c6db3d43f6096a9a08dc2fbf7cceacde8abf1f53a9ea35cdee016",
+          "event_hash": "15e11c6ff12c6db3d43f6096a9a08dc2fbf7cceacde8abf1f53a9ea35cdee016"
+        },
+        "result": "PASS",
+        "evidence_refs": [
+          {
+            "sha256": "3e3ba26bc4989ece25683942ce2004964136d7b9383f95f770fa7ad246fb626b",
+            "media_type": "text/plain",
+            "locator": "oliver-migration://migration-row-2026-0222/events/artifacts/pr55_replay_stdout_lf.txt"
+          },
+          {
+            "sha256": "7ff01c4f5a1f7b1ecae184880dbf7b23186f333f79fd2b520e94acd73da001b4",
+            "media_type": "text/plain",
+            "locator": "oliver-migration://migration-row-2026-0222/events/artifacts/pr55_checker_replay.json"
+          }
+        ],
+        "reason_code": "legacy-state-transition-SUSPENDED-to-VERIFIED-reproduced"
+      },
+      "signature": "f0d80b4def3f1e7dddea32ba5900a0a91eaa6094b71ad9bb5e95a33b30530597e8e88fd106ed60e0bb22e7cc35e23e3f8e11794fa199db7953220b623509b00f",
+      "event_hash": "6564479ea496824ecacf3b137250e4ef9f870b9b9aa0fc33c3663b34927b3a68"
+    }
+  ]
+}
