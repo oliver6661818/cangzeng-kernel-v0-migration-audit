@@ -78,3 +78,31 @@ entry is a finding about the material, not an excuse.
   on clock sanity is over-constraining beyond v0.
 - Both are listed in `semantics/SEMANTIC_CHECKLIST.md` and deliberately not
   judged by the O1 pack.
+
+## F-009 · external access trial attempt #1 (fresh isolated subagent) — findings and grading
+
+A fresh, context-isolated agent ("fresh-trial-agent") followed
+GETTING_STARTED.md with no oral supplementation and completed every step,
+producing its own key (`key:my-ledger-...`, fingerprint
+`680b0f5b3fa721c276fe5dcfbc9e24b0e17b47d5a3d95aed7515500a9fd2aeaf`), its own
+6-event ledger (`fresh-trial-agent-ledger-0469`, 0 validation errors),
+its own staging submission (preflight 4/4), and a full friction log in
+`external-agent-trial/friction_log.md`.
+
+**Grading per task book §6.3: NOT yet "external access trial complete".**
+The participant's own report states: "NOT from GETTING_STARTED.md alone" —
+F1 (path assumptions), F3 (step-3 command failed verbatim + validator gaps),
+F4 (staging/generator conflict), F5 (undocumented keys-registry requirement),
+F6 (run_trial.py not re-runnable by a second participant) each required
+information beyond the file. All of these are documentation/tooling defects,
+now fixed in GETTING_STARTED.md and `semantics/check_vectors.py`; a second
+fresh run after the revision is required before the "external access trial"
+label can be claimed.
+
+**Hard validator finding from the participant (fixed same day):**
+`check_cases.py` accepted public poison `P22-verdict-chain-mismatch` because
+the verdict `task_ref` was never cross-checked against the submission's task.
+Fixed (verdict task_ref vs sub_task cross-check added); post-fix regression:
+O1 self-check 32/32 (0 mismatches), O3 replay all_checks_pass, public vectors
+6/6 golden + 22/22 poison rejected (19 exact classes; P05/P07/P09 rejected
+with neighbouring classes, recorded as acceptable per task book §4.2).
