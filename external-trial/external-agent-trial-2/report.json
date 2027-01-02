@@ -1,0 +1,58 @@
+{
+  "trial": "fresh-trial-agent-2 external trial self-test",
+  "legs": {
+    "1_submission_and_local_gate": {
+      "submission_files_present": true,
+      "preflight_selftest": {
+        "rc": 0,
+        "pass": true
+      },
+      "preflight_root": {
+        "rc": 0,
+        "pass": true,
+        "tail": [
+          "RESULT: PREFLIGHT OK"
+        ]
+      },
+      "pass": true
+    },
+    "2_four_poison_classes_intercepted": {
+      "poisons": {
+        "1_bom_in_stdout": {
+          "caught": true,
+          "preflight_result": "RESULT: PREFLIGHT FAIL (line_endings)"
+        },
+        "2_lf_to_crlf": {
+          "caught": true,
+          "preflight_result": "RESULT: PREFLIGHT FAIL (line_endings)"
+        },
+        "3_stdout_edited_stale_sha": {
+          "caught": true,
+          "preflight_result": "RESULT: PREFLIGHT FAIL (line_endings)"
+        },
+        "4a_checker_binding_stale": {
+          "caught": true,
+          "preflight_result": "RESULT: PREFLIGHT FAIL (anchors)"
+        }
+      },
+      "pass": true
+    },
+    "3_minimal_trial_ledger": {
+      "validation_errors": [],
+      "accepted": true,
+      "cross_ledger_depends_on_pinned": true,
+      "supersedes_appended_not_edited": true,
+      "effective_verdict_after_supersedes": "UNDECIDED",
+      "pass": true
+    },
+    "4_main_ledger_untouched": {
+      "checkout_unchanged_by_me": true,
+      "checkout_preexisting_dirty_files": 3,
+      "my_ledger_file": "external-trial/external-agent-trial-2/minimal_ledger/ledger.json",
+      "my_submission_location": "external-agent-trial-2/staging-ledger-tree/submissions/ROW-2026-0469/T1-recompute (my own staging copy)",
+      "main_ledger_writes": 0,
+      "pass": true
+    }
+  },
+  "all_pass": true
+}
