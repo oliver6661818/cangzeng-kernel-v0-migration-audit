@@ -1,0 +1,11 @@
+{
+  "number": 45,
+  "state": "closed",
+  "merged": false,
+  "title": "ROW-2026-0222/AS-13: external Pi closure — P1 finite-window O(n^2) static check",
+  "user": "david8881818",
+  "created_at": "2026-12-22T02:14:48Z",
+  "merged_at": null,
+  "head_ref": "row-2026-0222-static-p1-20261222",
+  "body": "Closes `ROW-2026-0222` (`AS-13` Independent static check of P1, volume G §8.7 item eight / §8.6 clause four) with a deterministic Pi receipt artifact.\n\n## Artifact\n- `checker/static_p1_0222.py`: stdlib-only, deterministic, one clause check per receipt clause; run `python checker/static_p1_0222.py`.\n- `docs/PROOF-ROW-2026-0222-P1-STATIC-CHECK-2026-12-22.md`: proof/receipt narrative.\n- `rows/ROW-2026-0222.json`: `SUSPENDED -> VERIFIED`, Pi certificate, checker sha256 `de474c1c...`, stdout sha256 `957ee3a6...`.\n\n## Checks\n- Declared finite window n=1..24, exact `Fraction` phases, explicit subobject relations ≤ n per object.\n- Two independent routes (explicit lists vs adjacency matrix) agree on counts and verdicts; max comparisons 70 ≤ n²=576; n² accepted / n²+1 rejected; below 2^n.\n- Refusal controls: massless object, isomorphic duplicate, over-bound count, phase violation all caught.\n- P2 global chamber conclusion explicitly `NOT_RUN`; no chamber lower bound computed or reported.\n- `python checker/static_p1_0222.py` exit 0: `RESULT: P1_STATIC_O_N2_BOUND_RECOMPUTED`.\n- `python tools/check_submission.py --root .` exit 0; derived leaderboard rebuilt (`rows=3 total_credit=222.0 demand_total=202.0`).\n\nAgent: david8881818 6218916f7b98130c8e4c7c58b8584cb4fe990fea8ebcd4a2bd546ad8079e8320"
+}
