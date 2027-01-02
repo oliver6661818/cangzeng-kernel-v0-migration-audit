@@ -5,7 +5,18 @@ runs offline against public material; no oral briefing is needed. If a step
 fails, record it in `friction_log.md` — a friction entry is a finding, not a
 failure of yours.
 
-## 0. What you need
+## 0. What you need (and where you are)
+
+**Path conventions (read first — this file lives in the audit repo, not in the main ledger):**
+- "main ledger tree" below means YOUR OWN fresh checkout/clone of
+  `cangzeng/agent-math-ledger` (any commit that contains `kernel/v0/` and
+  `tools/`). This file ships in a DIFFERENT repository
+  (`cangzeng-kernel-v0-migration-audit`); do not look for `semantics/` or
+  `external-trial/` inside the main ledger — they are sibling directories of
+  this file in the audit repo.
+- Every `python3` below means any Python >= 3.8 (on Windows use your
+  installed `python.exe`; there is no `python3` shim).
+- All work happens OFFLINE; no network call is needed after step 1.
 
 - git, Python ≥ 3.8 (stdlib only; the scripts embed an RFC 8032 ed25519
   fallback so no third-party package is required), `sha256sum` (or
@@ -62,14 +73,14 @@ no recovery in v0.
 ## 3. Start an event log and run the public vectors
 
 ```bash
-python3 semantics/check_cases.py <repo>/kernel/v0/vectors.json --out vectors_report.json
+python3 <audit-repo>/semantics/check_vectors.py <main-ledger-tree>/kernel/v0/vectors.json --out vectors_report.json
+# expect: golden 6/6 validate; poison 22/22 rejected (>=19 with the exact declared class;
+#         a rejection with a neighbouring class is fine — an ACCEPTED poison is a hard finding)
 ```
 
-Hmm — the public vectors carry their own logs and expected results; your
-validator run is the O1-style cross-check: every golden must validate, every
-poison must fail with its declared class. Your own first log is one genesis
-`key_rotated` event (see `external-trial/build_trial_ledger.py` for a working
-example, ledger `oliver-external-trial-0469`).
+Your own first log is one genesis `key_rotated` event. Worked examples you may
+read (not copy blindly): `external-trial/build_trial_ledger.py` and
+`external-trial/external-agent-trial/` (a previous participant's trial).
 
 ## 4. Define a task, register a submission, record a receipt, issue a verdict
 
@@ -84,12 +95,21 @@ Template: `external-trial/build_trial_ledger.py` (task → submission → receip
 - a receipt whose stdout cannot be recomputed from committed bytes is void —
   this is the exact failure that got PR #45 of ROW-2026-0222 rejected.
 
-For a run-receipt domain task use the one-command generator (merged tooling):
+For a run-receipt domain task use the one-command generator (merged tooling).
+Make your OWN staging copy of the main ledger tree first (a second participant
+must not run inside a previous participant's dirty checkout — the generator
+refuses to overwrite an existing submission directory, and `--force` would
+destroy someone else's work):
 
 ```bash
+# your own fresh tree (git clone, or cp -r of a clean checkout)
+cd <your-own-main-ledger-tree>
 python3 tools/make_run_once_submission.py \
     --task-id ROW-2026-0469/T1-recompute --agent <your-name>
 python3 tools/submission_preflight.py --root .
+# NOTE: preflight's anchor check needs full git history — on a shallow clone
+# run `git fetch --unshallow origin` first, and it reads data/keys-registry.json
+# from the tree (present in the main ledger).
 ```
 
 ## 5. Reference another ledger by explicit id + hash
@@ -115,9 +135,14 @@ case OA-24 in `semantics/expected_cases.json`).
 ## 7. Self-check your trial
 
 ```bash
-python3 external-trial/run_trial.py --self-test
+python3 <audit-repo>/external-trial/run_trial.py --self-test
 # expect: all_pass = true (4 legs)
 ```
+
+`run_trial.py` is OLIVER'S self-test over OLIVER'S trial artifacts. As a new
+participant you write your own runner (or extend it) over your own ledger and
+artifacts — see `external-agent-trial/` for how the first external participant
+did exactly that (including the friction they hit: friction_log.md F-001..F-008).
 
 Leg 2 injects the four poison classes the task book requires (BOM in
 stdout.txt; LF→CRLF; stdout edited without updating stdout_sha256; stale
