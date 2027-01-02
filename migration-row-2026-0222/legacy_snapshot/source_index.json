@@ -1,0 +1,55 @@
+{
+  "anchor_commit": "47649e0cd18c11bf2d870bfc4a99b390f4fb61f7",
+  "repo": "cangzeng/agent-math-ledger",
+  "frozen_at": "2027-01-02T01:00:00Z",
+  "entries": [
+    {
+      "source_path": "rows/ROW-2026-0222.json",
+      "anchor_commit": "47649e0cd18c11bf2d870bfc4a99b390f4fb61f7",
+      "bytes": 12532,
+      "sha256": "60f5abcbc1da7fd15d7e296b4796f911d7cdb45f270612b5815366255a97746b"
+    },
+    {
+      "source_path": "checker/static_p1_0222.py",
+      "anchor_commit": "47649e0cd18c11bf2d870bfc4a99b390f4fb61f7",
+      "bytes": 7837,
+      "sha256": "daaf76bc153d2a236a7916142d64fd39e25c1e37b0582358a48a801a15be6231"
+    },
+    {
+      "source_path": "docs/PROOF-ROW-2026-0222-P1-STATIC-CHECK-2026-12-23.md",
+      "anchor_commit": "47649e0cd18c11bf2d870bfc4a99b390f4fb61f7",
+      "bytes": 3217,
+      "sha256": "c8b85803e6b2f291d29faf0e7874e1d610bd16e8241b33a68b25b691e069d177"
+    },
+    {
+      "source_path": "PR#45 (API metadata)",
+      "anchor_commit": "47649e0cd18c11bf2d870bfc4a99b390f4fb61f7",
+      "local_path": "pr-45.json",
+      "bytes": 1628,
+      "sha256": "b69618acf3a69a823b63075ceb6f7319b3303c4bd7fd01fc4b3bfa11dbd2cbaa"
+    },
+    {
+      "source_path": "PR#55 (API metadata)",
+      "anchor_commit": "47649e0cd18c11bf2d870bfc4a99b390f4fb61f7",
+      "local_path": "pr-55.json",
+      "bytes": 1943,
+      "sha256": "bd086d072052250b50c732ea7c0900c2c0faeb0316ab06f0d11616e3a4e95fcf"
+    },
+    {
+      "source_path": "PR#45 registrar verdict comments",
+      "anchor_commit": "47649e0cd18c11bf2d870bfc4a99b390f4fb61f7",
+      "local_path": "pr-45-registrar-verdict.json",
+      "bytes": 2019,
+      "sha256": "e11cc63d1df811ac3208b0a54b9bc52ca67cb6459f43e84685e5ec3d981e9531"
+    }
+  ],
+  "correspondence": {
+    "row_id": "ROW-2026-0222",
+    "slot": "A1-artifact",
+    "as_cell": "AS-13",
+    "pr45": "closed, NOT merged; registrar verdict = formal rejection (receipt hashes not reproducible: committed checker sha aa26b9d6... vs receipt de474c1c...; stdout sha neither raw fff6daea... nor LF-normalised af470d9b... matched receipt 957ee3a6...; receipt-embedded stdout produced by a different script version). Program itself exited 0 with the correct RESULT line — NOT a mathematical FAIL, NOT UNDECIDED.",
+    "pr55": "merged (replacement submission; title says \"Supersedes #45\"); fixes LF normalisation of checker self-hash and forces LF stdout; no verdict supersedes exists because PR#45 never produced a verdict.",
+    "final_state": "certificate_status.state = VERIFIED (Pi, A1-artifact), state_transition SUSPENDED->VERIFIED at 2026-12-23T01:12:13Z by external david8881818",
+    "withdrawal": "none (N/A)"
+  }
+}
