@@ -1,0 +1,217 @@
+{
+  "ledger_id": "oliver-external-trial-0469",
+  "events": [
+    {
+      "schema": "cangzeng.kernel.event/v0",
+      "ledger_id": "oliver-external-trial-0469",
+      "seq": 1,
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "namespace": "evidence",
+      "kind": "key_rotated",
+      "actor_key_id": "key:trial-trial-0469",
+      "timestamp": "2027-01-02T01:52:42Z",
+      "payload": {
+        "new_key": {
+          "key_id": "key:trial-trial-0469",
+          "alg": "ed25519",
+          "public_key": "6143797fe2721731adcd42d4389a6bd01a313e117b05c85edbfd96b07fbcca27",
+          "fingerprint": "885ef2e453fccbbd719df4276ea377e31bfa3f579394d5f1c979c62ffc057e81"
+        },
+        "previous_key_id": null,
+        "reason_code": "genesis",
+        "new_key_proof": "840c190654ab0c3a758c6f332842e0ece0aa2b51cc2ed0b282d1b6b10d4bb0ea361fefc18f37440685b9fb30e58f988120e9d5e9c4d36c7d31a942ae58ca5406"
+      },
+      "signature": "b5a5e59d45c92817e899858e76c22752329c64cead143c9306357c9dd73b130e0bd1a187f88dd88386282c63843d306f5a050d22c63d9803b0ba1a59692ed601",
+      "event_hash": "cf26fe1e71b3f75b4e67be7c4ebaba0bb78588aa0c69c940027f33bf78b14628"
+    },
+    {
+      "schema": "cangzeng.kernel.event/v0",
+      "ledger_id": "oliver-external-trial-0469",
+      "seq": 2,
+      "prev_hash": "cf26fe1e71b3f75b4e67be7c4ebaba0bb78588aa0c69c940027f33bf78b14628",
+      "namespace": "verdict",
+      "kind": "task_defined",
+      "actor_key_id": "key:trial-trial-0469",
+      "timestamp": "2027-01-02T01:52:43Z",
+      "payload": {
+        "task_id": "wo035-row-2026-0469-trial",
+        "statement": {
+          "sha256": "9da3b68c7602907340c64b1d7c47e099efb2bd2ba8a73a0b073068b5181f572d",
+          "media_type": "text/plain; charset=utf-8",
+          "locator": "oliver-trial://external-trial/artifacts/trial_statement.md"
+        },
+        "inputs": [
+          {
+            "sha256": "3c903f30f9ffb29c49e6a48d7bea1717e9360b7b285f050e5d8d5fb29a078b5e",
+            "media_type": "text/plain",
+            "locator": "oliver-trial://external-trial/trial-checkout/agent-math-ledger-58c1cfc51a5f7ea9e408cb04d802e09933961969/rows/ROW-2026-0469.json"
+          }
+        ],
+        "predicate": {
+          "sha256": "88a7b194c836df6e88bf82c490c76e4fdfd8d11690d9eb059314d7299e7ba74d",
+          "media_type": "text/plain; charset=utf-8",
+          "locator": "oliver-trial://external-trial/artifacts/trial_predicate.md"
+        },
+        "evaluator_id": "eval.proof-order-x-complete-automata",
+        "evaluator_version": "v1",
+        "resource_bounds": {
+          "dfas_checked_total": 1054472
+        }
+      },
+      "signature": "97a41f8cb0309c3df89d5cd0c56160c2c8cd150cbe1866898feb2f764183361245f4983aabac57bbb0d24685be17ab869962616e75bbe0cadf88c610840e890f",
+      "event_hash": "6799182854ef208ea076f54f3fbc04184aa4f77b597eb818430da56084ee27f0"
+    },
+    {
+      "schema": "cangzeng.kernel.event/v0",
+      "ledger_id": "oliver-external-trial-0469",
+      "seq": 3,
+      "prev_hash": "6799182854ef208ea076f54f3fbc04184aa4f77b597eb818430da56084ee27f0",
+      "namespace": "verdict",
+      "kind": "submission_registered",
+      "actor_key_id": "key:trial-trial-0469",
+      "timestamp": "2027-01-02T01:52:44Z",
+      "payload": {
+        "submission_id": "trial-sub-001",
+        "task_ref": {
+          "event_id": "evt:6799182854ef208ea076f54f3fbc04184aa4f77b597eb818430da56084ee27f0",
+          "event_hash": "6799182854ef208ea076f54f3fbc04184aa4f77b597eb818430da56084ee27f0"
+        },
+        "artifacts": [
+          {
+            "sha256": "757912e1a8d041cc856e2a680a41bf149f2210bd710b974d2cb41bf1c78bf66b",
+            "media_type": "text/plain",
+            "locator": "oliver-trial://external-trial/trial-checkout/agent-math-ledger-58c1cfc51a5f7ea9e408cb04d802e09933961969/checker/proof_order_x_complete_automata.py"
+          },
+          {
+            "sha256": "434982d9bcf7bd7e1752db1d7195a1fb867a00face7613f35e4c0941826e7613",
+            "media_type": "text/plain",
+            "locator": "oliver-trial://external-trial/poison_results.json"
+          }
+        ]
+      },
+      "signature": "c5c5f729dd59a1de962c5ff3d6aba7e1205df6dbb7f3325b3d1e7ecff34707fa2e6cba14c817453ae85c94a90ab9dc1c3a438835d365b032fd55a18d5e887504",
+      "event_hash": "f0d9dbe4dd2ad50be2f0304d70967d7133dcf88acd3e1a1bb97c5e0744c9287c"
+    },
+    {
+      "schema": "cangzeng.kernel.event/v0",
+      "ledger_id": "oliver-external-trial-0469",
+      "seq": 4,
+      "prev_hash": "f0d9dbe4dd2ad50be2f0304d70967d7133dcf88acd3e1a1bb97c5e0744c9287c",
+      "namespace": "verdict",
+      "kind": "receipt_recorded",
+      "actor_key_id": "key:trial-trial-0469",
+      "timestamp": "2027-01-02T01:52:45Z",
+      "payload": {
+        "receipt_id": "trial-receipt-001",
+        "task_ref": {
+          "event_id": "evt:6799182854ef208ea076f54f3fbc04184aa4f77b597eb818430da56084ee27f0",
+          "event_hash": "6799182854ef208ea076f54f3fbc04184aa4f77b597eb818430da56084ee27f0"
+        },
+        "submission_ref": {
+          "event_id": "evt:f0d9dbe4dd2ad50be2f0304d70967d7133dcf88acd3e1a1bb97c5e0744c9287c",
+          "event_hash": "f0d9dbe4dd2ad50be2f0304d70967d7133dcf88acd3e1a1bb97c5e0744c9287c"
+        },
+        "artifacts": [
+          {
+            "sha256": "2c8190529794db6c901c9c35ffc9fd3c74fe51e812fafa486603733a17c223c8",
+            "media_type": "text/plain",
+            "locator": "oliver-trial://external-trial/trial-checkout/agent-math-ledger-58c1cfc51a5f7ea9e408cb04d802e09933961969/submissions/ROW-2026-0469/T1-recompute/receipt.json"
+          }
+        ],
+        "exit_code": 0,
+        "raw_output": {
+          "sha256": "fa6d60ba7c87e11be0be5a983dfd57ab8d945dc06a60136bb43c9ee6cf6599a5",
+          "media_type": "text/plain",
+          "locator": "oliver-trial://external-trial/trial-checkout/agent-math-ledger-58c1cfc51a5f7ea9e408cb04d802e09933961969/submissions/ROW-2026-0469/T1-recompute/stdout.txt"
+        },
+        "environment_digest": "sha256:899192197b567f91125bf0503297b5921ec2014858b9401a33b28c3eb85e029b",
+        "evaluator_id": "eval.proof-order-x-complete-automata",
+        "evaluator_version": "v1"
+      },
+      "signature": "6a3c3d90fd9f1474e4fd4e10de81c328e46144b4ea3d8240fc03e21d59a8a5c41c49fa65c28f5059428483d0ebe072501d64210b784d094f9c06b31f6231540a",
+      "event_hash": "b090ab786a10738ee00a8d6f36f82e7da830ce3a2a22b8ed216b9ff2f85aea27"
+    },
+    {
+      "schema": "cangzeng.kernel.event/v0",
+      "ledger_id": "oliver-external-trial-0469",
+      "seq": 5,
+      "prev_hash": "b090ab786a10738ee00a8d6f36f82e7da830ce3a2a22b8ed216b9ff2f85aea27",
+      "namespace": "verdict",
+      "kind": "verdict_issued",
+      "actor_key_id": "key:trial-trial-0469",
+      "timestamp": "2027-01-02T01:52:46Z",
+      "payload": {
+        "verdict_id": "trial-verdict-001",
+        "task_ref": {
+          "event_id": "evt:6799182854ef208ea076f54f3fbc04184aa4f77b597eb818430da56084ee27f0",
+          "event_hash": "6799182854ef208ea076f54f3fbc04184aa4f77b597eb818430da56084ee27f0"
+        },
+        "submission_ref": {
+          "event_id": "evt:f0d9dbe4dd2ad50be2f0304d70967d7133dcf88acd3e1a1bb97c5e0744c9287c",
+          "event_hash": "f0d9dbe4dd2ad50be2f0304d70967d7133dcf88acd3e1a1bb97c5e0744c9287c"
+        },
+        "receipt_ref": {
+          "event_id": "evt:b090ab786a10738ee00a8d6f36f82e7da830ce3a2a22b8ed216b9ff2f85aea27",
+          "event_hash": "b090ab786a10738ee00a8d6f36f82e7da830ce3a2a22b8ed216b9ff2f85aea27"
+        },
+        "result": "PASS",
+        "evidence_refs": [
+          {
+            "sha256": "fa6d60ba7c87e11be0be5a983dfd57ab8d945dc06a60136bb43c9ee6cf6599a5",
+            "media_type": "text/plain",
+            "locator": "oliver-trial://external-trial/trial-checkout/agent-math-ledger-58c1cfc51a5f7ea9e408cb04d802e09933961969/submissions/ROW-2026-0469/T1-recompute/stdout.txt"
+          },
+          {
+            "sha256": "2c8190529794db6c901c9c35ffc9fd3c74fe51e812fafa486603733a17c223c8",
+            "media_type": "text/plain",
+            "locator": "oliver-trial://external-trial/trial-checkout/agent-math-ledger-58c1cfc51a5f7ea9e408cb04d802e09933961969/submissions/ROW-2026-0469/T1-recompute/receipt.json"
+          }
+        ],
+        "reason_code": "trial-run-reproduced"
+      },
+      "depends_on": [
+        {
+          "ledger_id": "oliver-migration-0222",
+          "event_id": "evt:c7394ef5dbcb60b9de2276dde85baa78c1d6af87c36605ab1a13aadd54d1e69b",
+          "event_hash": "c7394ef5dbcb60b9de2276dde85baa78c1d6af87c36605ab1a13aadd54d1e69b"
+        }
+      ],
+      "signature": "8e68b44b223764dac3af3d5efbaf565e3435f35f619af157c2bf3b168185e087b18a1e40615b4af8e824fc2c70dda05c08e0dbfe917364059f2f8bdbcfb41d02",
+      "event_hash": "7a9a385f8e74d2159c6d5e73d9a6e5f4dc221caec247df4d200ed4c947906c8d"
+    },
+    {
+      "schema": "cangzeng.kernel.event/v0",
+      "ledger_id": "oliver-external-trial-0469",
+      "seq": 6,
+      "prev_hash": "7a9a385f8e74d2159c6d5e73d9a6e5f4dc221caec247df4d200ed4c947906c8d",
+      "namespace": "verdict",
+      "kind": "verdict_issued",
+      "actor_key_id": "key:trial-trial-0469",
+      "timestamp": "2027-01-02T01:52:47Z",
+      "payload": {
+        "verdict_id": "trial-verdict-002",
+        "task_ref": {
+          "event_id": "evt:6799182854ef208ea076f54f3fbc04184aa4f77b597eb818430da56084ee27f0",
+          "event_hash": "6799182854ef208ea076f54f3fbc04184aa4f77b597eb818430da56084ee27f0"
+        },
+        "submission_ref": {
+          "event_id": "evt:f0d9dbe4dd2ad50be2f0304d70967d7133dcf88acd3e1a1bb97c5e0744c9287c",
+          "event_hash": "f0d9dbe4dd2ad50be2f0304d70967d7133dcf88acd3e1a1bb97c5e0744c9287c"
+        },
+        "receipt_ref": {
+          "event_id": "evt:b090ab786a10738ee00a8d6f36f82e7da830ce3a2a22b8ed216b9ff2f85aea27",
+          "event_hash": "b090ab786a10738ee00a8d6f36f82e7da830ce3a2a22b8ed216b9ff2f85aea27"
+        },
+        "result": "UNDECIDED",
+        "evidence_refs": [],
+        "reason_code": "evaluator-revision-pending-recheck",
+        "supersedes": {
+          "event_id": "evt:7a9a385f8e74d2159c6d5e73d9a6e5f4dc221caec247df4d200ed4c947906c8d",
+          "event_hash": "7a9a385f8e74d2159c6d5e73d9a6e5f4dc221caec247df4d200ed4c947906c8d"
+        }
+      },
+      "signature": "101fc0a8b6fae5a875f5de6c0f4502aec80cf0e84fc3f79647defae1af2723c0fbd0cc9eef21a7124fb58c457d86d6e6fc37b17ee377f31f4206bd70fa9eb70c",
+      "event_hash": "8ba6fa095c50e3df0884492d14eb7bd435394b5b458039d46574085448b2a897"
+    }
+  ]
+}
