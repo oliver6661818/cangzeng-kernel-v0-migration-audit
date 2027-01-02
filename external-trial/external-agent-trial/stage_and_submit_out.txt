@@ -1,0 +1,68 @@
+
+
+
+
+
+
+
+
+
+
+
+
+WROTE submissions/ROW-2026-0469/T1-recompute
+
+  task_id=ROW-2026-0469/T1-recompute exit_code=0 stdout_bytes=426 stdout_sha256=fa6d60ba7c87e11be0be5a983dfd57ab8d945dc06a60136bb43c9ee6cf6599a5 line_endings=LF
+
+  reproduced=true
+
+  checker=checker/proof_order_x_complete_automata.py checker_sha256=757912e1a8d041cc856e2a680a41bf149f2210bd710b974d2cb41bf1c78bf66b anchor=e5b6c31605021acb44a68add95569ca6a9a8033c
+
+  next: python3 tools/submission_preflight.py --root .
+
+
+
+== submission_preflight root=C:\Users\Administrator\WorkBuddy\2026-12-17-16-43-58\cangzeng\kv0-audit\external-trial\external-agent-trial\staging ==
+
+
+
+-- layout (check_submission.py) --
+
+-- ROW-2026-0469/T1-recompute (lean=0 receipt=True method=False t2_data=False)
+
+
+
+RESULT: 1 submission directory well formed
+
+
+
+-- anchors (anchor_resolve_check.py) --
+
+anchors local=1 external=0 warnings=0 errors=0
+
+RESULT: ANCHORS RESOLVED
+
+
+
+-- line_endings (receipt_line_ending_check.py) --
+
+receipts checked=1 warnings=0 errors=0
+
+RESULT: LINE ENDINGS OK
+
+
+
+-- custody (custody_check.py) --
+
+custody entries=1 classes=unverified:1
+
+RESULT: custody annotations PASS (1 submissions)
+
+
+
+PREFLIGHT 4/4 checks passed
+
+RESULT: PREFLIGHT OK
+
+
+
