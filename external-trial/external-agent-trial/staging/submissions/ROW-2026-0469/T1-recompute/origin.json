@@ -1,0 +1,8 @@
+{
+  "task_id": "ROW-2026-0469/T1-recompute",
+  "origin_kind": "run_once",
+  "agent": "fresh-trial-agent",
+  "key_fingerprint": "680b0f5b3fa721c276fe5dcfbc9e24b0e17b47d5a3d95aed7515500a9fd2aeaf",
+  "corpus_anchor": "cangzeng/agent-math-ledger@e5b6c31605021acb44a68add95569ca6a9a8033c",
+  "date": "2027-01-02"
+}
