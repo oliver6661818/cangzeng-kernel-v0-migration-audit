@@ -1,5 +1,16 @@
-O4 — external access trial with the minimal task package (WO-035 domain material).
-Entry tools (main repo #320, merged): tools/make_run_once_submission.py,
-tools/submission_preflight.py. Trial ledger is Oliver-owned; four poison
-classes (BOM, CRLF, stdout-without-sha-update, stale checker/anchor binding)
-must be intercepted by preflight. Not started.
+# O4 — external access trial (minimal task package, WO-035 domain material)
+
+Status: **document self-test COMPLETE** (report.json all_pass=true);
+the "external access trial" label needs a NEW agent to follow
+GETTING_STARTED.md with no oral supplementation (task book §6.3).
+
+- `GETTING_STARTED.md` — the eight-step path for a fresh participant
+- `make_run_once_submission.py` + `submission_preflight.py` — merged #320 tools
+- `trial-checkout/` (local, git-ignored) — main-ledger checkout used for the
+  one-command submission + preflight + four-poison experiment
+- `poison_results.json` / `poison3_result.json` — poison interception evidence
+- `build_trial_ledger.py` + `minimal_ledger/ledger.json` — Oliver-owned trial
+  ledger (kernel events, public key only, supersedes re-judgment, pinned
+  cross-ledger depends_on)
+- `run_trial.py --self-test` — idempotent 4-leg self-check
+- `friction_log.md` — every snag, honestly recorded (F-001..F-007)
