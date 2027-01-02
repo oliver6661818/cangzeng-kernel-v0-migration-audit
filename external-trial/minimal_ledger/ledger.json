@@ -9,7 +9,7 @@
       "namespace": "evidence",
       "kind": "key_rotated",
       "actor_key_id": "key:trial-trial-0469",
-      "timestamp": "2027-01-02T01:03:51Z",
+      "timestamp": "2027-01-02T01:52:42Z",
       "payload": {
         "new_key": {
           "key_id": "key:trial-trial-0469",
@@ -21,18 +21,18 @@
         "reason_code": "genesis",
         "new_key_proof": "840c190654ab0c3a758c6f332842e0ece0aa2b51cc2ed0b282d1b6b10d4bb0ea361fefc18f37440685b9fb30e58f988120e9d5e9c4d36c7d31a942ae58ca5406"
       },
-      "signature": "b9be00067ef2502132cb0d03e33d70f08272f583bf1ac2d4e001ef3c9e295a2b92b9e568dd6065a8b83862862eb07f74443a4221222fe82a3d448656ae7c2b08",
-      "event_hash": "c2a24f3e0742be2035eb54ba8c19251a29087558b44f1795862bb78c76cfdd03"
+      "signature": "b5a5e59d45c92817e899858e76c22752329c64cead143c9306357c9dd73b130e0bd1a187f88dd88386282c63843d306f5a050d22c63d9803b0ba1a59692ed601",
+      "event_hash": "cf26fe1e71b3f75b4e67be7c4ebaba0bb78588aa0c69c940027f33bf78b14628"
     },
     {
       "schema": "cangzeng.kernel.event/v0",
       "ledger_id": "oliver-external-trial-0469",
       "seq": 2,
-      "prev_hash": "c2a24f3e0742be2035eb54ba8c19251a29087558b44f1795862bb78c76cfdd03",
+      "prev_hash": "cf26fe1e71b3f75b4e67be7c4ebaba0bb78588aa0c69c940027f33bf78b14628",
       "namespace": "verdict",
       "kind": "task_defined",
       "actor_key_id": "key:trial-trial-0469",
-      "timestamp": "2027-01-02T01:03:52Z",
+      "timestamp": "2027-01-02T01:52:43Z",
       "payload": {
         "task_id": "wo035-row-2026-0469-trial",
         "statement": {
@@ -58,23 +58,23 @@
           "dfas_checked_total": 1054472
         }
       },
-      "signature": "56ad8948f511f6c25a4b1fae4c4503668115382398e82191be3d563bd1d3f1f5fbcfb05454d2f25116e9ea7867bc048abf097c2206a79d897397bfbe14747a07",
-      "event_hash": "44b2b340339c21426b5fdedebe1ec6207b677c74469dbff4a5230a3fa6a9ee35"
+      "signature": "97a41f8cb0309c3df89d5cd0c56160c2c8cd150cbe1866898feb2f764183361245f4983aabac57bbb0d24685be17ab869962616e75bbe0cadf88c610840e890f",
+      "event_hash": "6799182854ef208ea076f54f3fbc04184aa4f77b597eb818430da56084ee27f0"
     },
     {
       "schema": "cangzeng.kernel.event/v0",
       "ledger_id": "oliver-external-trial-0469",
       "seq": 3,
-      "prev_hash": "44b2b340339c21426b5fdedebe1ec6207b677c74469dbff4a5230a3fa6a9ee35",
+      "prev_hash": "6799182854ef208ea076f54f3fbc04184aa4f77b597eb818430da56084ee27f0",
       "namespace": "verdict",
       "kind": "submission_registered",
       "actor_key_id": "key:trial-trial-0469",
-      "timestamp": "2027-01-02T01:03:53Z",
+      "timestamp": "2027-01-02T01:52:44Z",
       "payload": {
         "submission_id": "trial-sub-001",
         "task_ref": {
-          "event_id": "evt:44b2b340339c21426b5fdedebe1ec6207b677c74469dbff4a5230a3fa6a9ee35",
-          "event_hash": "44b2b340339c21426b5fdedebe1ec6207b677c74469dbff4a5230a3fa6a9ee35"
+          "event_id": "evt:6799182854ef208ea076f54f3fbc04184aa4f77b597eb818430da56084ee27f0",
+          "event_hash": "6799182854ef208ea076f54f3fbc04184aa4f77b597eb818430da56084ee27f0"
         },
         "artifacts": [
           {
@@ -83,33 +83,33 @@
             "locator": "oliver-trial://external-trial/trial-checkout/agent-math-ledger-58c1cfc51a5f7ea9e408cb04d802e09933961969/checker/proof_order_x_complete_automata.py"
           },
           {
-            "sha256": "04eaf20f5572a3097b92b7e0c44751a12bcbddd7e9ff5b5a93656d0ac6bb5c18",
+            "sha256": "434982d9bcf7bd7e1752db1d7195a1fb867a00face7613f35e4c0941826e7613",
             "media_type": "text/plain",
             "locator": "oliver-trial://external-trial/poison_results.json"
           }
         ]
       },
-      "signature": "fb4936e0300aa3d43e95073e7a5c03a7dfe78f5863d92fc4c093304fe4968b15768547907d7c9d6ac0380398fd5e0cdbc5bfb2118b3e621a8b0fe5189156b704",
-      "event_hash": "15bbd6e859af85531de4bb6c27b560f43c0e65d0d0c7fb684dfa40a722dd5022"
+      "signature": "c5c5f729dd59a1de962c5ff3d6aba7e1205df6dbb7f3325b3d1e7ecff34707fa2e6cba14c817453ae85c94a90ab9dc1c3a438835d365b032fd55a18d5e887504",
+      "event_hash": "f0d9dbe4dd2ad50be2f0304d70967d7133dcf88acd3e1a1bb97c5e0744c9287c"
     },
     {
       "schema": "cangzeng.kernel.event/v0",
       "ledger_id": "oliver-external-trial-0469",
       "seq": 4,
-      "prev_hash": "15bbd6e859af85531de4bb6c27b560f43c0e65d0d0c7fb684dfa40a722dd5022",
+      "prev_hash": "f0d9dbe4dd2ad50be2f0304d70967d7133dcf88acd3e1a1bb97c5e0744c9287c",
       "namespace": "verdict",
       "kind": "receipt_recorded",
       "actor_key_id": "key:trial-trial-0469",
-      "timestamp": "2027-01-02T01:03:54Z",
+      "timestamp": "2027-01-02T01:52:45Z",
       "payload": {
         "receipt_id": "trial-receipt-001",
         "task_ref": {
-          "event_id": "evt:44b2b340339c21426b5fdedebe1ec6207b677c74469dbff4a5230a3fa6a9ee35",
-          "event_hash": "44b2b340339c21426b5fdedebe1ec6207b677c74469dbff4a5230a3fa6a9ee35"
+          "event_id": "evt:6799182854ef208ea076f54f3fbc04184aa4f77b597eb818430da56084ee27f0",
+          "event_hash": "6799182854ef208ea076f54f3fbc04184aa4f77b597eb818430da56084ee27f0"
         },
         "submission_ref": {
-          "event_id": "evt:15bbd6e859af85531de4bb6c27b560f43c0e65d0d0c7fb684dfa40a722dd5022",
-          "event_hash": "15bbd6e859af85531de4bb6c27b560f43c0e65d0d0c7fb684dfa40a722dd5022"
+          "event_id": "evt:f0d9dbe4dd2ad50be2f0304d70967d7133dcf88acd3e1a1bb97c5e0744c9287c",
+          "event_hash": "f0d9dbe4dd2ad50be2f0304d70967d7133dcf88acd3e1a1bb97c5e0744c9287c"
         },
         "artifacts": [
           {
@@ -128,31 +128,31 @@
         "evaluator_id": "eval.proof-order-x-complete-automata",
         "evaluator_version": "v1"
       },
-      "signature": "1119d3d46ab9d02de687b3fbdccb237f6cfd9611c815f9a4be388d1bd75163fb04494e0fc62656d173ea046a8e4cc6008ff72a99e9875970bb6b73415721c80d",
-      "event_hash": "33509d3427b939017fab9df93b1fb3eff30f5954dc4769c3c7c3d976b9ca1508"
+      "signature": "6a3c3d90fd9f1474e4fd4e10de81c328e46144b4ea3d8240fc03e21d59a8a5c41c49fa65c28f5059428483d0ebe072501d64210b784d094f9c06b31f6231540a",
+      "event_hash": "b090ab786a10738ee00a8d6f36f82e7da830ce3a2a22b8ed216b9ff2f85aea27"
     },
     {
       "schema": "cangzeng.kernel.event/v0",
       "ledger_id": "oliver-external-trial-0469",
       "seq": 5,
-      "prev_hash": "33509d3427b939017fab9df93b1fb3eff30f5954dc4769c3c7c3d976b9ca1508",
+      "prev_hash": "b090ab786a10738ee00a8d6f36f82e7da830ce3a2a22b8ed216b9ff2f85aea27",
       "namespace": "verdict",
       "kind": "verdict_issued",
       "actor_key_id": "key:trial-trial-0469",
-      "timestamp": "2027-01-02T01:03:55Z",
+      "timestamp": "2027-01-02T01:52:46Z",
       "payload": {
         "verdict_id": "trial-verdict-001",
         "task_ref": {
-          "event_id": "evt:44b2b340339c21426b5fdedebe1ec6207b677c74469dbff4a5230a3fa6a9ee35",
-          "event_hash": "44b2b340339c21426b5fdedebe1ec6207b677c74469dbff4a5230a3fa6a9ee35"
+          "event_id": "evt:6799182854ef208ea076f54f3fbc04184aa4f77b597eb818430da56084ee27f0",
+          "event_hash": "6799182854ef208ea076f54f3fbc04184aa4f77b597eb818430da56084ee27f0"
         },
         "submission_ref": {
-          "event_id": "evt:15bbd6e859af85531de4bb6c27b560f43c0e65d0d0c7fb684dfa40a722dd5022",
-          "event_hash": "15bbd6e859af85531de4bb6c27b560f43c0e65d0d0c7fb684dfa40a722dd5022"
+          "event_id": "evt:f0d9dbe4dd2ad50be2f0304d70967d7133dcf88acd3e1a1bb97c5e0744c9287c",
+          "event_hash": "f0d9dbe4dd2ad50be2f0304d70967d7133dcf88acd3e1a1bb97c5e0744c9287c"
         },
         "receipt_ref": {
-          "event_id": "evt:33509d3427b939017fab9df93b1fb3eff30f5954dc4769c3c7c3d976b9ca1508",
-          "event_hash": "33509d3427b939017fab9df93b1fb3eff30f5954dc4769c3c7c3d976b9ca1508"
+          "event_id": "evt:b090ab786a10738ee00a8d6f36f82e7da830ce3a2a22b8ed216b9ff2f85aea27",
+          "event_hash": "b090ab786a10738ee00a8d6f36f82e7da830ce3a2a22b8ed216b9ff2f85aea27"
         },
         "result": "PASS",
         "evidence_refs": [
@@ -172,46 +172,46 @@
       "depends_on": [
         {
           "ledger_id": "oliver-migration-0222",
-          "event_id": "evt:49c1d387fab3f3ca925f75284919f8fd7c50fdb2b48c6972dce76514f0fb89ff",
-          "event_hash": "49c1d387fab3f3ca925f75284919f8fd7c50fdb2b48c6972dce76514f0fb89ff"
+          "event_id": "evt:c7394ef5dbcb60b9de2276dde85baa78c1d6af87c36605ab1a13aadd54d1e69b",
+          "event_hash": "c7394ef5dbcb60b9de2276dde85baa78c1d6af87c36605ab1a13aadd54d1e69b"
         }
       ],
-      "signature": "dc309c989019eb86bf6c0d26e597363615ef76e067599b7712c4b467f8c037b7a307b18f5637d1a9f847fdeae8bb58dd9274ff2a15226182b3d890d855348409",
-      "event_hash": "c43504b062e8aa83ea95d06b358c518ad429f4990d3171cdd2a54c0adad80476"
+      "signature": "8e68b44b223764dac3af3d5efbaf565e3435f35f619af157c2bf3b168185e087b18a1e40615b4af8e824fc2c70dda05c08e0dbfe917364059f2f8bdbcfb41d02",
+      "event_hash": "7a9a385f8e74d2159c6d5e73d9a6e5f4dc221caec247df4d200ed4c947906c8d"
     },
     {
       "schema": "cangzeng.kernel.event/v0",
       "ledger_id": "oliver-external-trial-0469",
       "seq": 6,
-      "prev_hash": "c43504b062e8aa83ea95d06b358c518ad429f4990d3171cdd2a54c0adad80476",
+      "prev_hash": "7a9a385f8e74d2159c6d5e73d9a6e5f4dc221caec247df4d200ed4c947906c8d",
       "namespace": "verdict",
       "kind": "verdict_issued",
       "actor_key_id": "key:trial-trial-0469",
-      "timestamp": "2027-01-02T01:03:56Z",
+      "timestamp": "2027-01-02T01:52:47Z",
       "payload": {
         "verdict_id": "trial-verdict-002",
         "task_ref": {
-          "event_id": "evt:44b2b340339c21426b5fdedebe1ec6207b677c74469dbff4a5230a3fa6a9ee35",
-          "event_hash": "44b2b340339c21426b5fdedebe1ec6207b677c74469dbff4a5230a3fa6a9ee35"
+          "event_id": "evt:6799182854ef208ea076f54f3fbc04184aa4f77b597eb818430da56084ee27f0",
+          "event_hash": "6799182854ef208ea076f54f3fbc04184aa4f77b597eb818430da56084ee27f0"
         },
         "submission_ref": {
-          "event_id": "evt:15bbd6e859af85531de4bb6c27b560f43c0e65d0d0c7fb684dfa40a722dd5022",
-          "event_hash": "15bbd6e859af85531de4bb6c27b560f43c0e65d0d0c7fb684dfa40a722dd5022"
+          "event_id": "evt:f0d9dbe4dd2ad50be2f0304d70967d7133dcf88acd3e1a1bb97c5e0744c9287c",
+          "event_hash": "f0d9dbe4dd2ad50be2f0304d70967d7133dcf88acd3e1a1bb97c5e0744c9287c"
         },
         "receipt_ref": {
-          "event_id": "evt:33509d3427b939017fab9df93b1fb3eff30f5954dc4769c3c7c3d976b9ca1508",
-          "event_hash": "33509d3427b939017fab9df93b1fb3eff30f5954dc4769c3c7c3d976b9ca1508"
+          "event_id": "evt:b090ab786a10738ee00a8d6f36f82e7da830ce3a2a22b8ed216b9ff2f85aea27",
+          "event_hash": "b090ab786a10738ee00a8d6f36f82e7da830ce3a2a22b8ed216b9ff2f85aea27"
         },
         "result": "UNDECIDED",
         "evidence_refs": [],
         "reason_code": "evaluator-revision-pending-recheck",
         "supersedes": {
-          "event_id": "evt:c43504b062e8aa83ea95d06b358c518ad429f4990d3171cdd2a54c0adad80476",
-          "event_hash": "c43504b062e8aa83ea95d06b358c518ad429f4990d3171cdd2a54c0adad80476"
+          "event_id": "evt:7a9a385f8e74d2159c6d5e73d9a6e5f4dc221caec247df4d200ed4c947906c8d",
+          "event_hash": "7a9a385f8e74d2159c6d5e73d9a6e5f4dc221caec247df4d200ed4c947906c8d"
         }
       },
-      "signature": "51ec51dfa00f3910d6216bf84fda91bdf18deefa07cd94d26e6476fe21f51bf4518191da5c3dab040d64eb62711c4c185af19d4a226fa470f29bfaecd257ff0c",
-      "event_hash": "9f3a3436319bdb3568375bd2e8076afbb26a516890f9b11ac0ac0674fa600a3e"
+      "signature": "101fc0a8b6fae5a875f5de6c0f4502aec80cf0e84fc3f79647defae1af2723c0fbd0cc9eef21a7124fb58c457d86d6e6fc37b17ee377f31f4206bd70fa9eb70c",
+      "event_hash": "8ba6fa095c50e3df0884492d14eb7bd435394b5b458039d46574085448b2a897"
     }
   ]
 }
